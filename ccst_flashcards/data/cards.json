@@ -1,0 +1,4202 @@
+[
+  {
+    "id": 1,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "Which layer of the OSI model is responsible for logical addressing (IP) and path selection across networks?",
+    "options": [
+      "Layer 5 (Session)",
+      "Layer 4 (Transport)",
+      "Layer 2 (Data Link)",
+      "Layer 3 (Network)"
+    ],
+    "correct_index": 3,
+    "explanation": "The OSI Network layer (Layer 3) handles logical addressing such as IPv4/IPv6 and routing packets between different networks."
+  },
+  {
+    "id": 2,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "What is the Protocol Data Unit (PDU) name at Layer 2 (Data Link) of the OSI model?",
+    "options": [
+      "Frame",
+      "Segment",
+      "Packet",
+      "Bit"
+    ],
+    "correct_index": 0,
+    "explanation": "Data Link layer encapsulates packets into Frames with Layer 2 headers (such as source/destination MAC addresses) and a FCS trailer."
+  },
+  {
+    "id": 3,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "Which OSI layer adds source and destination MAC addresses and checks for transmission errors using a Frame Check Sequence (FCS)?",
+    "options": [
+      "Network (Layer 3)",
+      "Transport (Layer 4)",
+      "Physical (Layer 1)",
+      "Data Link (Layer 2)"
+    ],
+    "correct_index": 3,
+    "explanation": "Layer 2 (Data Link) uses physical MAC addresses for local delivery and appends an FCS trailer for error detection."
+  },
+  {
+    "id": 4,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "In the TCP/IP model, which layer corresponds to the combined OSI Session, Presentation, and Application layers?",
+    "options": [
+      "Internet",
+      "Application",
+      "Network Access",
+      "Transport"
+    ],
+    "correct_index": 1,
+    "explanation": "The 4-layer TCP/IP model combines the top three OSI layers (5, 6, and 7) into its single Application layer."
+  },
+  {
+    "id": 5,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "What is the correct order of encapsulation as data moves down the protocol stack on a sending host?",
+    "options": [
+      "Segment -> Data -> Frame -> Packet -> Bits",
+      "Data -> Packet -> Segment -> Frame -> Bits",
+      "Data -> Segment -> Packet -> Frame -> Bits",
+      "Bits -> Frame -> Packet -> Segment -> Data"
+    ],
+    "correct_index": 2,
+    "explanation": "As application data descends from Layer 7/4 down to Layer 1, it is encapsulated into segments (L4), packets (L3), frames (L2), and bits (L1)."
+  },
+  {
+    "id": 6,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "Which OSI layer handles data encryption, compression, and character encoding formats such as TLS or JPEG?",
+    "options": [
+      "Presentation (Layer 6)",
+      "Application (Layer 7)",
+      "Transport (Layer 4)",
+      "Session (Layer 5)"
+    ],
+    "correct_index": 0,
+    "explanation": "Layer 6 (Presentation) formats, encrypts, and compresses data so the receiving application can interpret it properly."
+  },
+  {
+    "id": 7,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "Which OSI layer establishes, manages, and terminates communication dialogues between two hosts?",
+    "options": [
+      "Session (Layer 5)",
+      "Presentation (Layer 6)",
+      "Transport (Layer 4)",
+      "Network (Layer 3)"
+    ],
+    "correct_index": 0,
+    "explanation": "The Session layer (Layer 5) opens, synchronizes, and tears down sessions between communicating applications."
+  },
+  {
+    "id": 8,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "Which protocol resolves a known IPv4 address to a Layer 2 MAC address on a local Ethernet segment?",
+    "options": [
+      "DNS",
+      "DHCP",
+      "ICMP",
+      "ARP"
+    ],
+    "correct_index": 3,
+    "explanation": "Address Resolution Protocol (ARP) broadcasts a request on the local LAN asking which host owns a target IPv4 address so it can learn the MAC address."
+  },
+  {
+    "id": 9,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "When a host sends a packet to a destination on a remote subnet, what destination MAC address is placed in the Layer 2 frame?",
+    "options": [
+      "The broadcast MAC address FF:FF:FF:FF:FF:FF",
+      "The MAC address of the local default gateway router",
+      "The MAC address of the local DNS server",
+      "The MAC address of the final remote destination host"
+    ],
+    "correct_index": 1,
+    "explanation": "Layer 2 frames only traverse a single local link. For remote subnets, the host addresses the frame to its default gateway's MAC address."
+  },
+  {
+    "id": 10,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "What is the PDU called at Layer 4 (Transport) when using TCP?",
+    "options": [
+      "Datagram",
+      "Frame",
+      "Packet",
+      "Segment"
+    ],
+    "correct_index": 3,
+    "explanation": "TCP divides data into Segments at the Transport layer (UDP units are typically called datagrams)."
+  },
+  {
+    "id": 11,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "Which OSI layer defines electrical voltages, light pulses, radio frequencies, pinouts, and bit transmission?",
+    "options": [
+      "Network (Layer 3)",
+      "Physical (Layer 1)",
+      "Data Link (Layer 2)",
+      "Transport (Layer 4)"
+    ],
+    "correct_index": 1,
+    "explanation": "Layer 1 (Physical) deals with raw bit transmission over copper, fiber, or wireless media and physical connector/signal specifications."
+  },
+  {
+    "id": 12,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "Which four layers comprise the standard 4-layer TCP/IP model?",
+    "options": [
+      "Network Access, Internet, Transport, Application",
+      "Physical, Data Link, Network, Transport",
+      "Access, Distribution, Core, Application",
+      "Link, Session, Presentation, Application"
+    ],
+    "correct_index": 0,
+    "explanation": "The classic RFC 1122 TCP/IP model defines four layers: Network Access (Link), Internet, Transport, and Application."
+  },
+  {
+    "id": 13,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "What happens during decapsulation on a receiving host?",
+    "options": [
+      "The host adds new Layer 2 and Layer 3 headers before forwarding the frame",
+      "Each layer inspects and strips its corresponding header before passing payload upward",
+      "The NIC converts Application data directly into raw electrical signals",
+      "Routers replace the source and destination IP addresses inside the payload"
+    ],
+    "correct_index": 1,
+    "explanation": "Decapsulation is the reverse of encapsulation: as data moves up the stack, each layer reads and removes its header/trailer."
+  },
+  {
+    "id": 14,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "What is the hexadecimal representation of an Ethernet Layer 2 broadcast MAC address?",
+    "options": [
+      "255.255.255.255",
+      "00:00:00:00:00:00",
+      "FE:80:00:00:00:00",
+      "FF:FF:FF:FF:FF:FF"
+    ],
+    "correct_index": 3,
+    "explanation": "An Ethernet broadcast frame sets all 48 bits of the destination MAC address to 1, written in hex as FF:FF:FF:FF:FF:FF."
+  },
+  {
+    "id": 15,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.1 Building Blocks",
+    "question": "Which Transport-layer identifier allows a single host to run multiple network services simultaneously without mixing traffic?",
+    "options": [
+      "Subnet mask",
+      "MAC address",
+      "Port number",
+      "TTL value"
+    ],
+    "correct_index": 2,
+    "explanation": "TCP and UDP use 16-bit port numbers (0–65535) to multiplex and demultiplex traffic to specific applications."
+  },
+  {
+    "id": 16,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.2 Bandwidth & Throughput",
+    "question": "How does bandwidth differ from throughput?",
+    "options": [
+      "Bandwidth measures packet loss, while throughput measures cable length",
+      "Bandwidth is the theoretical maximum link capacity, while throughput is the actual measured data rate achieved",
+      "Bandwidth only applies to wireless networks, while throughput only applies to fiber",
+      "Bandwidth is measured in milliseconds, while throughput is measured in bits per second"
+    ],
+    "correct_index": 1,
+    "explanation": "Bandwidth represents the rated theoretical capacity of a medium (e.g., 1 Gbps), whereas throughput is the actual rate transferred over time."
+  },
+  {
+    "id": 17,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.2 Bandwidth & Throughput",
+    "question": "What is the term for the actual usable application-layer data delivered per second, excluding protocol headers and retransmissions?",
+    "options": [
+      "Jitter",
+      "Bandwidth",
+      "Goodput",
+      "Latency"
+    ],
+    "correct_index": 2,
+    "explanation": "Goodput measures useful application payload delivered per unit of time, stripping away protocol overhead and retransmitted packets."
+  },
+  {
+    "id": 18,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.2 Bandwidth & Throughput",
+    "question": "What network metric describes the time it takes for a packet to travel from source to destination?",
+    "options": [
+      "Duplex",
+      "Throughput",
+      "Latency",
+      "Bandwidth"
+    ],
+    "correct_index": 2,
+    "explanation": "Latency (delay) measures travel time, commonly reported in milliseconds (ms), either one-way or as round-trip time (RTT)."
+  },
+  {
+    "id": 19,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.2 Bandwidth & Throughput",
+    "question": "Which metric measures the variation in delay between consecutive arriving packets, heavily affecting VoIP and video calls?",
+    "options": [
+      "Attenuation",
+      "MTU",
+      "Jitter",
+      "Bandwidth"
+    ],
+    "correct_index": 2,
+    "explanation": "Jitter is inconsistent packet arrival delay; high jitter causes choppy audio or buffering in real-time voice/video traffic."
+  },
+  {
+    "id": 20,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.2 Bandwidth & Throughput",
+    "question": "Which command-line tool is commonly used between two controlled endpoints on a LAN or WAN to accurately measure maximum TCP/UDP throughput?",
+    "options": [
+      "arp",
+      "iperf",
+      "nslookup",
+      "tracert"
+    ],
+    "correct_index": 1,
+    "explanation": "iperf (or iperf3) runs a client-server test to generate controlled traffic streams and measure real TCP/UDP throughput, jitter, and packet loss."
+  },
+  {
+    "id": 21,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.2 Bandwidth & Throughput",
+    "question": "Why might a browser-based internet speed test report lower throughput than your 1 Gbps Ethernet port rating?",
+    "options": [
+      "Throughput is bottlenecked by ISP plan limits, congestion, Wi-Fi overhead, or server distance",
+      "Browser speed tests measure round-trip latency instead of data rate",
+      "TCP automatically disables flow control above 100 Mbps",
+      "Ethernet links always cap usable traffic at 10% of rated bandwidth"
+    ],
+    "correct_index": 0,
+    "explanation": "End-to-end throughput is constrained by the slowest link in the path, protocol overhead, congestion, and ISP throttling."
+  },
+  {
+    "id": 22,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.2 Bandwidth & Throughput",
+    "question": "What units are typically used to express network bandwidth and throughput?",
+    "options": [
+      "Hertz per meter",
+      "Bits per second (Mbps, Gbps)",
+      "Bytes per millisecond",
+      "Packets per hop"
+    ],
+    "correct_index": 1,
+    "explanation": "Network speeds are conventionally measured in bits per second (bps, Kbps, Mbps, Gbps), whereas storage/file sizes often use bytes."
+  },
+  {
+    "id": 23,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.2 Bandwidth & Throughput",
+    "question": "If a 100 Mbps link experiences heavy TCP retransmissions due to interference, what happens to effective throughput?",
+    "options": [
+      "The switch permanently converts the port to UDP-only mode",
+      "Rated bandwidth dynamically increases to 200 Mbps",
+      "Effective throughput drops while rated link bandwidth stays 100 Mbps",
+      "Both bandwidth and latency drop to zero"
+    ],
+    "correct_index": 2,
+    "explanation": "Physical link bandwidth remains fixed, but retransmissions consume airtime/wire capacity and reduce actual throughput."
+  },
+  {
+    "id": 24,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.3 Scopes & Topologies",
+    "question": "Which network scope covers devices within a single individual's immediate workspace, typically over Bluetooth or USB?",
+    "options": [
+      "WAN (Wide Area Network)",
+      "MAN (Metropolitan Area Network)",
+      "CAN (Campus Area Network)",
+      "PAN (Personal Area Network)"
+    ],
+    "correct_index": 3,
+    "explanation": "A Personal Area Network (PAN) connects personal devices (headset, smartwatch, phone, laptop) within a few meters."
+  },
+  {
+    "id": 25,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.3 Scopes & Topologies",
+    "question": "Which network type connects multiple buildings across a single university or corporate property under one organization's control?",
+    "options": [
+      "SAN (Storage Area Network)",
+      "CAN (Campus Area Network)",
+      "PAN (Personal Area Network)",
+      "MAN (Metropolitan Area Network)"
+    ],
+    "correct_index": 1,
+    "explanation": "A Campus Area Network (CAN) interconnects multiple LANs across contiguous buildings in a university or enterprise campus."
+  },
+  {
+    "id": 26,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.3 Scopes & Topologies",
+    "question": "Which network scope spans across a city or metropolitan region, often linking multiple corporate branches via metro Ethernet or fiber rings?",
+    "options": [
+      "PAN (Personal Area Network)",
+      "MAN (Metropolitan Area Network)",
+      "WLAN (Wireless Local Area Network)",
+      "LAN (Local Area Network)"
+    ],
+    "correct_index": 1,
+    "explanation": "A MAN covers a city-scale geographic footprint, larger than a LAN/CAN but smaller than a wide-area WAN."
+  },
+  {
+    "id": 27,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.3 Scopes & Topologies",
+    "question": "In a physical star topology using Ethernet switches, what happens if a single workstation's drop cable is unplugged?",
+    "options": [
+      "Only that workstation loses connectivity while the rest of the network continues operating",
+      "The switch stops forwarding ARP broadcasts for every port",
+      "The entire LAN collapses immediately because the signal ring breaks",
+      "All devices attached to the switch halve their bandwidth"
+    ],
+    "correct_index": 0,
+    "explanation": "In a star topology, each endpoint has a dedicated cable to the central switch, isolating single-cable failures."
+  },
+  {
+    "id": 28,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.3 Scopes & Topologies",
+    "question": "Which network topology connects every node directly to every other node, offering maximum redundancy at high cabling/link cost?",
+    "options": [
+      "Star",
+      "Bus",
+      "Full mesh",
+      "Ring"
+    ],
+    "correct_index": 2,
+    "explanation": "A full mesh provides dedicated paths between every pair of nodes (n*(n-1)/2 links), maximizing fault tolerance."
+  },
+  {
+    "id": 29,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.3 Scopes & Topologies",
+    "question": "What is the difference between a physical topology and a logical topology?",
+    "options": [
+      "Physical describes how cables and devices are arranged; logical describes how data actually flows across the network",
+      "Physical applies only to wireless networks; logical applies only to fiber",
+      "Physical defines IP subnets; logical defines rack mounting height",
+      "Physical requires routers; logical eliminates the need for switches"
+    ],
+    "correct_index": 0,
+    "explanation": "Physical topology maps physical layout and cabling, while logical topology shows virtual traffic paths, VLANs, or IP forwarding flow."
+  },
+  {
+    "id": 30,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.3 Scopes & Topologies",
+    "question": "Why is a partial mesh topology commonly used in enterprise WANs instead of a full mesh?",
+    "options": [
+      "It balances redundancy on critical sites while reducing link cost and complexity",
+      "Partial mesh completely eliminates the need for IP routing protocols",
+      "Full mesh cannot carry encrypted VPN traffic",
+      "Partial mesh guarantees zero latency across satellite links"
+    ],
+    "correct_index": 0,
+    "explanation": "Partial mesh connects key hub or mission-critical sites redundantly without paying for a link between every pair of branch offices."
+  },
+  {
+    "id": 31,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.3 Scopes & Topologies",
+    "question": "Which legacy topology used a single shared coaxial backbone cable with terminators at both ends?",
+    "options": [
+      "Full mesh topology",
+      "Spine-leaf topology",
+      "Star topology",
+      "Bus topology"
+    ],
+    "correct_index": 3,
+    "explanation": "Classic bus topology shared a single coaxial trunk (e.g., 10BASE2/10BASE5); any break or missing terminator disrupted the whole segment."
+  },
+  {
+    "id": 32,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.3 Scopes & Topologies",
+    "question": "Which network scope describes an IEEE 802.11 wireless network serving an office floor or home?",
+    "options": [
+      "WAN (Wide Area Network)",
+      "SAN (Storage Area Network)",
+      "WLAN (Wireless Local Area Network)",
+      "MAN (Metropolitan Area Network)"
+    ],
+    "correct_index": 2,
+    "explanation": "A WLAN is a local area network built over wireless radio (Wi-Fi) rather than wired Ethernet."
+  },
+  {
+    "id": 33,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.4 Cloud & On-Premises",
+    "question": "Which cloud service model provides ready-to-use software over the internet (such as Microsoft 365 or Google Workspace) with no OS or server maintenance by the customer?",
+    "options": [
+      "SaaS (Software as a Service)",
+      "IaaS (Infrastructure as a Service)",
+      "On-premises hosting",
+      "PaaS (Platform as a Service)"
+    ],
+    "correct_index": 0,
+    "explanation": "SaaS delivers complete managed applications via web or client interfaces; the provider manages infrastructure, OS, runtime, and app updates."
+  },
+  {
+    "id": 34,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.4 Cloud & On-Premises",
+    "question": "Which cloud service model supplies virtualized compute, storage, and networking while leaving OS patching and application management to the customer?",
+    "options": [
+      "SaaS (Software as a Service)",
+      "PaaS (Platform as a Service)",
+      "IaaS (Infrastructure as a Service)",
+      "FaaS (Function as a Service)"
+    ],
+    "correct_index": 2,
+    "explanation": "IaaS (e.g., AWS EC2, Azure VMs) rents foundational virtual hardware; the customer installs and maintains the guest OS and apps."
+  },
+  {
+    "id": 35,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.4 Cloud & On-Premises",
+    "question": "Which cloud model gives developers a managed runtime environment and database platform to deploy custom code without managing underlying servers or OS patching?",
+    "options": [
+      "IaaS (Infrastructure as a Service)",
+      "Colocation",
+      "SaaS (Software as a Service)",
+      "PaaS (Platform as a Service)"
+    ],
+    "correct_index": 3,
+    "explanation": "PaaS abstracts away server and OS management so developers focus on deploying applications and managing their data."
+  },
+  {
+    "id": 36,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.4 Cloud & On-Premises",
+    "question": "What characterizes a hybrid cloud deployment?",
+    "options": [
+      "Running only free SaaS applications without any local servers",
+      "Using two different ISP fiber links at a single branch office",
+      "Combining on-premises private infrastructure with public cloud resources connected over a network",
+      "Deploying an isolated air-gapped server room with no internet access"
+    ],
+    "correct_index": 2,
+    "explanation": "Hybrid cloud integrates private/on-prem resources and public cloud services so workloads and data can span both environments."
+  },
+  {
+    "id": 37,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.4 Cloud & On-Premises",
+    "question": "Which cloud deployment model dedicates infrastructure exclusively to a single organization, either hosted on-site or by a third party?",
+    "options": [
+      "Private cloud",
+      "Community SaaS",
+      "Public cloud",
+      "Edge hotspot"
+    ],
+    "correct_index": 0,
+    "explanation": "A private cloud is single-tenant infrastructure dedicated to one organization for tighter control, compliance, or customization."
+  },
+  {
+    "id": 38,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.4 Cloud & On-Premises",
+    "question": "Compared to on-premises server purchases, why do businesses often adopt public cloud services for variable workloads?",
+    "options": [
+      "Public cloud removes the organization's responsibility for configuring user permissions",
+      "Public cloud eliminates the need for any user authentication",
+      "Public cloud guarantees zero internet dependency for remote workers",
+      "Elasticity and pay-as-you-go operational expenditure (OpEx) without upfront hardware delays"
+    ],
+    "correct_index": 3,
+    "explanation": "Public cloud enables rapid scaling up/down and shifts big upfront CapEx hardware costs to usage-based OpEx."
+  },
+  {
+    "id": 39,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.4 Cloud & On-Premises",
+    "question": "Which technology allows remote and hybrid employees to securely access internal on-premises corporate resources over the public internet?",
+    "options": [
+      "DHCP Relay",
+      "Port Mirroring",
+      "VPN (Virtual Private Network)",
+      "NAT Overload"
+    ],
+    "correct_index": 2,
+    "explanation": "A VPN creates an encrypted tunnel across untrusted networks so remote endpoints safely reach private corporate subnets."
+  },
+  {
+    "id": 40,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.4 Cloud & On-Premises",
+    "question": "In a SaaS shared responsibility model, which element remains primarily the customer's responsibility?",
+    "options": [
+      "Managing user accounts, access permissions, and customer data governance",
+      "Patching the underlying hypervisor firmware",
+      "Replacing failed physical disks in the cloud data center",
+      "Maintaining physical HVAC cooling in the provider facility"
+    ],
+    "correct_index": 0,
+    "explanation": "Even with SaaS, the customer still controls identity lifecycle, MFA enforcement, permissions, and data classification."
+  },
+  {
+    "id": 41,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "Which Transport protocol is connection-oriented, uses a 3-way handshake, and guarantees reliable ordered delivery?",
+    "options": [
+      "ICMP",
+      "ARP",
+      "UDP",
+      "TCP"
+    ],
+    "correct_index": 3,
+    "explanation": "TCP establishes sessions via SYN/SYN-ACK/ACK, numbers bytes for ordering, and retransmits lost segments."
+  },
+  {
+    "id": 42,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "Why do real-time voice (VoIP), live streaming, and DNS queries often prefer UDP over TCP?",
+    "options": [
+      "UDP requires no IP addresses to traverse routers",
+      "UDP guarantees 100% packet delivery through window scaling",
+      "UDP encrypts all payloads automatically using AES-256",
+      "UDP has low header overhead and avoids retransmission delays for time-sensitive traffic"
+    ],
+    "correct_index": 3,
+    "explanation": "UDP is connectionless and skips handshake/retransmission stalls, keeping latency low for quick lookups and real-time media."
+  },
+  {
+    "id": 43,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "What is the exact packet sequence of a TCP 3-way handshake?",
+    "options": [
+      "REQUEST -> REPLY -> ACK",
+      "SYN -> SYN-ACK -> ACK",
+      "SYN -> ACK -> FIN",
+      "DISCOVER -> OFFER -> REQUEST"
+    ],
+    "correct_index": 1,
+    "explanation": "The client sends SYN, the server responds with SYN-ACK, and the client confirms with ACK to open the connection."
+  },
+  {
+    "id": 44,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "Which well-known port numbers are used by HTTP and HTTPS respectively?",
+    "options": [
+      "TCP 22 and TCP 23",
+      "UDP 67 and UDP 68",
+      "TCP 80 and TCP 443",
+      "TCP 20 and TCP 21"
+    ],
+    "correct_index": 2,
+    "explanation": "Unencrypted HTTP defaults to TCP port 80, while TLS-encrypted HTTPS defaults to TCP port 443."
+  },
+  {
+    "id": 45,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "How does SFTP differ from TFTP?",
+    "options": [
+      "TFTP requires multi-factor authentication, while SFTP has no authentication",
+      "SFTP only transfers Cisco IOS images, while TFTP only transfers web pages",
+      "SFTP runs securely over SSH (TCP 22), while TFTP is unencrypted over UDP 69 for simple file transfers",
+      "SFTP uses UDP 69, while TFTP uses TCP 443"
+    ],
+    "correct_index": 2,
+    "explanation": "SFTP encrypts commands and data inside SSH on TCP 22; TFTP is a lightweight, unauthenticated UDP port 69 protocol."
+  },
+  {
+    "id": 46,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "Which well-known ports are used by standard FTP for data transfer and control commands?",
+    "options": [
+      "TCP 110 and TCP 143",
+      "TCP 20 (data) and TCP 21 (control)",
+      "UDP 67 and UDP 68",
+      "TCP 22 and TCP 23"
+    ],
+    "correct_index": 1,
+    "explanation": "Classic FTP uses TCP port 21 for the control channel and TCP port 20 for active-mode data transfers."
+  },
+  {
+    "id": 47,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "What is the four-step message sequence (DORA) a client uses to lease an IPv4 address via DHCP?",
+    "options": [
+      "Discover -> Offer -> Request -> Acknowledge",
+      "SYN -> Offer -> ACK -> Release",
+      "Detect -> Open -> Renew -> Assign",
+      "Hello -> Query -> Reply -> Confirm"
+    ],
+    "correct_index": 0,
+    "explanation": "DHCP clients broadcast Discover, receive Offer(s), broadcast Request for one offer, and receive Acknowledge from the server."
+  },
+  {
+    "id": 48,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "Which UDP ports are used by DHCPv4 servers and clients?",
+    "options": [
+      "UDP 67 (server) and UDP 68 (client)",
+      "UDP 53 (server) and UDP 54 (client)",
+      "TCP 80 (server) and TCP 443 (client)",
+      "UDP 123 (server) and UDP 161 (client)"
+    ],
+    "correct_index": 0,
+    "explanation": "DHCPv4 servers listen on UDP port 67 and clients listen on UDP port 68."
+  },
+  {
+    "id": 49,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "Which protocol translates human-readable domain names like www.cisco.com into IP addresses, primarily over port 53?",
+    "options": [
+      "NTP",
+      "DHCP",
+      "ICMP",
+      "DNS"
+    ],
+    "correct_index": 3,
+    "explanation": "Domain Name System (DNS) resolves domain names to IPv4 (A) or IPv6 (AAAA) records using UDP/TCP port 53."
+  },
+  {
+    "id": 50,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "Which DNS resource record maps a hostname to an IPv6 address?",
+    "options": [
+      "AAAA record",
+      "A record",
+      "PTR record",
+      "MX record"
+    ],
+    "correct_index": 0,
+    "explanation": "An A record maps a name to IPv4, whereas a quad-A (AAAA) record maps a name to a 128-bit IPv6 address."
+  },
+  {
+    "id": 51,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "Which protocol synchronizes system clocks across routers, switches, and servers using UDP port 123?",
+    "options": [
+      "TFTP (Trivial File Transfer Protocol)",
+      "SNMP (Simple Network Management Protocol)",
+      "NTP (Network Time Protocol)",
+      "SMTP (Simple Mail Transfer Protocol)"
+    ],
+    "correct_index": 2,
+    "explanation": "NTP operates over UDP port 123 to keep logs, certificates, and authentication tokens time-synchronized across devices."
+  },
+  {
+    "id": 52,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "Which protocol is used by ping and traceroute to report reachability errors such as 'Destination Unreachable' or 'Time Exceeded'?",
+    "options": [
+      "SNMP",
+      "DHCP",
+      "ICMP",
+      "ARP"
+    ],
+    "correct_index": 2,
+    "explanation": "Internet Control Message Protocol (ICMP) carries Echo Request/Reply and error diagnostics like Time Exceeded and Destination Unreachable."
+  },
+  {
+    "id": 53,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "Why is SSH (TCP 22) strongly preferred over Telnet (TCP 23) for remote device administration?",
+    "options": [
+      "SSH encrypts credentials and session traffic, whereas Telnet sends everything in plaintext",
+      "SSH uses UDP so it works without a routing table",
+      "Telnet is blocked inside private RFC 1918 subnets",
+      "SSH automatically backs up switch configurations every minute"
+    ],
+    "correct_index": 0,
+    "explanation": "Telnet transmits usernames, passwords, and commands in cleartext; SSH protects management sessions with strong encryption."
+  },
+  {
+    "id": 54,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "Which protocol uses TCP port 25 to send outgoing email between mail servers?",
+    "options": [
+      "SMTP",
+      "POP3",
+      "IMAP",
+      "SNMP"
+    ],
+    "correct_index": 0,
+    "explanation": "Simple Mail Transfer Protocol (SMTP) handles mail submission/relay between servers on TCP port 25 (or 587 for authenticated submission)."
+  },
+  {
+    "id": 55,
+    "domain": "1.0 Standards and Concepts",
+    "objective": "1.5 Applications & Protocols",
+    "question": "Which pair of ports is used for SNMP polling/gets and SNMP asynchronous traps?",
+    "options": [
+      "TCP 389 and TCP 636",
+      "UDP 67 and UDP 68",
+      "TCP 20 and TCP 21",
+      "UDP 161 (polling/agent) and UDP 162 (traps)"
+    ],
+    "correct_index": 3,
+    "explanation": "SNMP managers poll agents on UDP 161, while agents send unsolicited alert traps to managers on UDP 162."
+  },
+  {
+    "id": 56,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.1 Private vs Public IP",
+    "question": "Which IPv4 address block is reserved by RFC 1918 for private internal networks?",
+    "options": [
+      "172.16.0.0 to 172.31.255.255 (172.16.0.0/12)",
+      "192.0.0.0 to 192.255.255.255 (192.0.0.0/8)",
+      "172.0.0.0 to 172.63.255.255 (172.0.0.0/10)",
+      "169.254.0.0 to 169.254.255.255 (169.254.0.0/16)"
+    ],
+    "correct_index": 0,
+    "explanation": "RFC 1918 defines three private IPv4 ranges: 10.0.0.0/8, 172.16.0.0/12 (172.16–172.31), and 192.168.0.0/16."
+  },
+  {
+    "id": 57,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.1 Private vs Public IP",
+    "question": "A Windows PC fails to reach a DHCP server and self-assigns 169.254.42.19/16. What type of address is this?",
+    "options": [
+      "RFC 1918 Class B private address",
+      "Multicast group address",
+      "APIPA (Automatic Private IP Addressing / link-local)",
+      "Loopback diagnostic address"
+    ],
+    "correct_index": 2,
+    "explanation": "169.254.0.0/16 is APIPA (RFC 3927 link-local), automatically assigned when DHCP fails; it is non-routable off the local link."
+  },
+  {
+    "id": 58,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.1 Private vs Public IP",
+    "question": "Which IPv4 address range is reserved for host loopback testing?",
+    "options": [
+      "127.0.0.0/8 (commonly 127.0.0.1)",
+      "10.0.0.0/8",
+      "192.168.0.0/16",
+      "224.0.0.0/4"
+    ],
+    "correct_index": 0,
+    "explanation": "127.0.0.0/8 is reserved for loopback testing of the local host's TCP/IP stack; 127.0.0.1 is the standard host loopback address."
+  },
+  {
+    "id": 59,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.1 Private vs Public IP",
+    "question": "Why must private RFC 1918 IPv4 addresses undergo NAT before reaching the public internet?",
+    "options": [
+      "Private IPv4 addresses cannot carry TCP traffic",
+      "Public internet routers drop RFC 1918 private addresses because they are not globally unique",
+      "RFC 1918 addresses use 64 bits instead of 32 bits",
+      "Routers can only route Class D addresses over fiber links"
+    ],
+    "correct_index": 1,
+    "explanation": "Many organizations reuse the same RFC 1918 addresses internally, so an edge router translates them to a globally unique public IP via NAT/PAT."
+  },
+  {
+    "id": 60,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.1 Private vs Public IP",
+    "question": "Which type of NAT allows thousands of internal private hosts to share a single public IPv4 address using unique source port numbers?",
+    "options": [
+      "Static 1-to-1 NAT",
+      "PAT (Port Address Translation / NAT Overload)",
+      "ARP Proxy",
+      "Split-horizon DNS"
+    ],
+    "correct_index": 1,
+    "explanation": "PAT (NAT Overload) maps multiple internal IP:port sockets to distinct external ports on a single public IPv4 address."
+  },
+  {
+    "id": 61,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.1 Private vs Public IP",
+    "question": "Under legacy classful IPv4 addressing, what is the first-octet range for Class A addresses?",
+    "options": [
+      "224 to 239",
+      "128 to 191",
+      "1 to 126 (with 127 reserved for loopback)",
+      "192 to 223"
+    ],
+    "correct_index": 2,
+    "explanation": "Class A covers leading bit 0 (first octets 1–126 usable; 0 is default/this network and 127 is loopback)."
+  },
+  {
+    "id": 62,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.1 Private vs Public IP",
+    "question": "Under legacy classful IPv4 addressing, which address class begins with first octets 192 through 223?",
+    "options": [
+      "Class C",
+      "Class A",
+      "Class B",
+      "Class D"
+    ],
+    "correct_index": 0,
+    "explanation": "Class C covers first octets 192–223 (default classful mask /24), Class B is 128–191, and Class D (224–239) is multicast."
+  },
+  {
+    "id": 63,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.1 Private vs Public IP",
+    "question": "Which IPv4 address range is reserved for IPv4 multicast traffic (legacy Class D)?",
+    "options": [
+      "172.16.0.0 to 172.31.255.255",
+      "224.0.0.0 to 239.255.255.255",
+      "192.168.0.0 to 192.168.255.255",
+      "240.0.0.0 to 255.255.255.255"
+    ],
+    "correct_index": 1,
+    "explanation": "224.0.0.0/4 (224.0.0.0–239.255.255.255) is reserved for IPv4 multicast (used by OSPF 224.0.0.5, mDNS 224.0.0.251, etc.)."
+  },
+  {
+    "id": 64,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.1 Private vs Public IP",
+    "question": "Which of the following IPv4 addresses is a publicly routable address rather than an RFC 1918 private address?",
+    "options": [
+      "10.254.1.1",
+      "192.168.99.2",
+      "172.16.10.5",
+      "172.32.10.5"
+    ],
+    "correct_index": 3,
+    "explanation": "172.16.0.0/12 ends at 172.31.255.255; therefore 172.32.10.5 is a public IPv4 address."
+  },
+  {
+    "id": 65,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.1 Private vs Public IP",
+    "question": "When an external web server needs to be reachable from the internet while hosted on an internal private IP, which NAT method maps one fixed public IP to one fixed internal server IP?",
+    "options": [
+      "Static NAT",
+      "Split tunneling",
+      "Dynamic PAT",
+      "APIPA"
+    ],
+    "correct_index": 0,
+    "explanation": "Static NAT creates a permanent 1-to-1 mapping between a specific public IP address and an internal server's private IP."
+  },
+  {
+    "id": 66,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.1 Private vs Public IP",
+    "question": "Which organization oversees global coordination of IP address allocation and DNS root zones, delegating blocks to Regional Internet Registries (RIRs)?",
+    "options": [
+      "TIA",
+      "IEEE",
+      "IANA",
+      "ANSI"
+    ],
+    "correct_index": 2,
+    "explanation": "The Internet Assigned Numbers Authority (IANA) allocates IP blocks to RIRs like ARIN, RIPE NCC, and APNIC."
+  },
+  {
+    "id": 67,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.1 Private vs Public IP",
+    "question": "Which IPv4 address is NOT valid as a private RFC 1918 address?",
+    "options": [
+      "192.169.1.10",
+      "172.24.0.10",
+      "192.168.1.10",
+      "10.0.50.1"
+    ],
+    "correct_index": 0,
+    "explanation": "The Class C RFC 1918 private block is strictly 192.168.0.0/16; 192.169.x.x is public."
+  },
+  {
+    "id": 68,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "How many bits make up an IPv4 address?",
+    "options": [
+      "128 bits (eight hextets)",
+      "64 bits (eight octets)",
+      "32 bits (four 8-bit octets)",
+      "48 bits (six octets)"
+    ],
+    "correct_index": 2,
+    "explanation": "An IPv4 address is 32 bits long, usually written in dotted-decimal format as four 8-bit octets (0–255 each)."
+  },
+  {
+    "id": 69,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What is the binary representation of the decimal octet 192?",
+    "options": [
+      "10100000",
+      "11000000",
+      "11100000",
+      "10000000"
+    ],
+    "correct_index": 1,
+    "explanation": "128 + 64 = 192, so the two highest-order bits are 1 and the remaining six bits are 0: 11000000."
+  },
+  {
+    "id": 70,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What decimal value corresponds to the binary octet 10101100?",
+    "options": [
+      "192",
+      "180",
+      "168",
+      "172"
+    ],
+    "correct_index": 3,
+    "explanation": "128 + 32 + 8 + 4 = 172 (10101100 in binary)."
+  },
+  {
+    "id": 71,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What is the dotted-decimal subnet mask for a /26 CIDR prefix?",
+    "options": [
+      "255.255.255.240",
+      "255.255.255.192",
+      "255.255.255.224",
+      "255.255.255.128"
+    ],
+    "correct_index": 1,
+    "explanation": "A /26 mask has 26 network bits: 8+8+8+2. Two bits in the fourth octet equals 128 + 64 = 192 (255.255.255.192)."
+  },
+  {
+    "id": 72,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What is the CIDR prefix notation for the subnet mask 255.255.255.224?",
+    "options": [
+      "/28",
+      "/27",
+      "/26",
+      "/25"
+    ],
+    "correct_index": 1,
+    "explanation": "224 in binary is 11100000 (3 network bits in the last octet). 24 + 3 = /27."
+  },
+  {
+    "id": 73,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What is the dotted-decimal subnet mask for a /28 prefix?",
+    "options": [
+      "255.255.255.240",
+      "255.255.255.248",
+      "255.255.255.252",
+      "255.255.255.224"
+    ],
+    "correct_index": 0,
+    "explanation": "Four bits in the fourth octet (128+64+32+16 = 240) gives 255.255.255.240 for /28."
+  },
+  {
+    "id": 74,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "How many usable host IPv4 addresses are available in a /26 subnet?",
+    "options": [
+      "30",
+      "126",
+      "64",
+      "62"
+    ],
+    "correct_index": 3,
+    "explanation": "A /26 subnet leaves 6 host bits (32 - 26 = 6). Usable hosts = 2^6 - 2 = 64 - 2 = 62."
+  },
+  {
+    "id": 75,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "How many usable host IPv4 addresses are available in a /27 subnet?",
+    "options": [
+      "14",
+      "32",
+      "62",
+      "30"
+    ],
+    "correct_index": 3,
+    "explanation": "A /27 leaves 5 host bits: 2^5 - 2 = 32 - 2 = 30 usable host addresses."
+  },
+  {
+    "id": 76,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "How many usable host IPv4 addresses exist in a /30 point-to-point router link subnet?",
+    "options": [
+      "1",
+      "6",
+      "2",
+      "4"
+    ],
+    "correct_index": 2,
+    "explanation": "A /30 leaves 2 host bits: 2^2 - 2 = 2 usable host IP addresses, ideal for point-to-point links."
+  },
+  {
+    "id": 77,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "Which CIDR prefix provides the smallest subnet supporting 14 usable host addresses?",
+    "options": [
+      "/28",
+      "/27",
+      "/29",
+      "/30"
+    ],
+    "correct_index": 0,
+    "explanation": "/28 leaves 4 host bits: 2^4 - 2 = 14 usable hosts. (/29 only provides 6 usable hosts.)"
+  },
+  {
+    "id": 78,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "Which CIDR prefix is the smallest standard subnet capable of supporting 50 hosts?",
+    "options": [
+      "/28",
+      "/25",
+      "/26",
+      "/27"
+    ],
+    "correct_index": 2,
+    "explanation": "/27 gives only 30 usable hosts, whereas /26 gives 62 usable hosts—sufficient for 50 hosts."
+  },
+  {
+    "id": 79,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What are the network address and broadcast address for the host IP 192.168.10.75/26?",
+    "options": [
+      "Network: 192.168.10.64, Broadcast: 192.168.10.95",
+      "Network: 192.168.10.0, Broadcast: 192.168.10.127",
+      "Network: 192.168.10.32, Broadcast: 192.168.10.95",
+      "Network: 192.168.10.64, Broadcast: 192.168.10.127"
+    ],
+    "correct_index": 3,
+    "explanation": "A /26 has a block size of 64 in the fourth octet (0, 64, 128, 192). 75 falls in 64–127: network .64, broadcast .127."
+  },
+  {
+    "id": 80,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What is the usable host range for the subnet 192.168.5.96/27?",
+    "options": [
+      "192.168.5.97 to 192.168.5.126",
+      "192.168.5.65 to 192.168.5.126",
+      "192.168.5.96 to 192.168.5.127",
+      "192.168.5.97 to 192.168.5.110"
+    ],
+    "correct_index": 0,
+    "explanation": "/27 has block size 32. The block starting at .96 ends at broadcast .127, so usable hosts are .97 through .126."
+  },
+  {
+    "id": 81,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What is the broadcast address of the subnet 10.1.20.48/28?",
+    "options": [
+      "10.1.20.79",
+      "10.1.20.63",
+      "10.1.20.55",
+      "10.1.20.64"
+    ],
+    "correct_index": 1,
+    "explanation": "/28 has a block size of 16. Starting at 48, the subnet runs 48–63; the next subnet starts at 64, so broadcast is .63."
+  },
+  {
+    "id": 82,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What is the network address for host 172.16.45.130/25?",
+    "options": [
+      "172.16.45.129",
+      "172.16.45.128",
+      "172.16.45.64",
+      "172.16.45.0"
+    ],
+    "correct_index": 1,
+    "explanation": "/25 splits a /24 into two blocks of 128: 0–127 and 128–255. Host .130 belongs to network 172.16.45.128."
+  },
+  {
+    "id": 83,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "Why are the first address (all-zero host bits) and last address (all-one host bits) of a standard IPv4 subnet excluded from host assignment?",
+    "options": [
+      "They are reserved exclusively for IPv6 tunneling",
+      "They are reserved as the network ID and the subnet broadcast address",
+      "They cannot be represented in binary form",
+      "They are permanently assigned to DNS and NTP servers"
+    ],
+    "correct_index": 1,
+    "explanation": "The all-zeros host address identifies the subnet itself, and the all-ones host address serves as the directed broadcast address."
+  },
+  {
+    "id": 84,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What is the dotted-decimal subnet mask for a /20 prefix?",
+    "options": [
+      "255.255.248.0",
+      "255.255.224.0",
+      "255.255.192.0",
+      "255.255.240.0"
+    ],
+    "correct_index": 3,
+    "explanation": "/20 equals 8 + 8 + 4 bits. Four bits in the third octet equals 128+64+32+16 = 240, yielding 255.255.240.0."
+  },
+  {
+    "id": 85,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "Are 192.168.1.60/26 and 192.168.1.70/26 on the same IPv4 subnet?",
+    "options": [
+      "No; .70 is a reserved APIPA address",
+      "No; .60 is in 192.168.1.0/26 (0–63) and .70 is in 192.168.1.64/26 (64–127)",
+      "Yes; /26 has a block size of 128",
+      "Yes; both share the 192.168.1.0 network"
+    ],
+    "correct_index": 1,
+    "explanation": "/26 has block size 64. Subnet 1 covers .0–.63 and Subnet 2 covers .64–.127, so a router is required between .60 and .70."
+  },
+  {
+    "id": 86,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "If you borrow 3 host bits from a /24 network (making /27), how many equal subnets are created?",
+    "options": [
+      "4 subnets",
+      "16 subnets",
+      "6 subnets",
+      "8 subnets"
+    ],
+    "correct_index": 3,
+    "explanation": "Borrowing s = 3 bits produces 2^3 = 8 subnets, each with 30 usable host addresses."
+  },
+  {
+    "id": 87,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What is the primary purpose of Variable Length Subnet Masking (VLSM)?",
+    "options": [
+      "To eliminate default gateways on switched LANs",
+      "To allocate different-sized subnets from a single block based on each segment's host needs, minimizing wasted IPs",
+      "To convert IPv4 addresses automatically into IPv6 addresses",
+      "To allow duplicate IP addresses inside the same broadcast domain"
+    ],
+    "correct_index": 1,
+    "explanation": "VLSM lets engineers carve large blocks for large user LANs (/24, /25) and tiny /30 subnets for WAN links without wasting addresses."
+  },
+  {
+    "id": 88,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "Which device breaks up a Layer 2 broadcast domain into separate subnets?",
+    "options": [
+      "A repeater",
+      "A router (or Layer 3 switch)",
+      "A passive patch panel",
+      "A Layer 2 switch"
+    ],
+    "correct_index": 1,
+    "explanation": "Switches forward broadcasts out all ports in a VLAN; routers terminate Layer 2 broadcasts at subnet boundaries."
+  },
+  {
+    "id": 89,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What is the subnet mask 255.255.252.0 in CIDR prefix notation?",
+    "options": [
+      "/22",
+      "/21",
+      "/20",
+      "/23"
+    ],
+    "correct_index": 0,
+    "explanation": "252 in binary is 11111100 (6 network bits in the third octet). 8 + 8 + 6 = /22."
+  },
+  {
+    "id": 90,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "How many total usable hosts are in a /23 subnet?",
+    "options": [
+      "510",
+      "512",
+      "254",
+      "1022"
+    ],
+    "correct_index": 0,
+    "explanation": "A /23 has 32 - 23 = 9 host bits. 2^9 - 2 = 512 - 2 = 510 usable host IPv4 addresses."
+  },
+  {
+    "id": 91,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "Which address in 192.168.40.0/29 is a valid usable host address?",
+    "options": [
+      "192.168.40.6",
+      "192.168.40.7",
+      "192.168.40.0",
+      "192.168.40.8"
+    ],
+    "correct_index": 0,
+    "explanation": "/29 has block size 8: .0 is network, .1–.6 are usable hosts, .7 is broadcast, and .8 is the next subnet's network ID."
+  },
+  {
+    "id": 92,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.2 IPv4 & Subnets",
+    "question": "What does the special prefix 0.0.0.0/0 represent in an IPv4 routing table?",
+    "options": [
+      "The default route matching any IPv4 destination not covered by a more specific route",
+      "The host loopback interface",
+      "An automatic broadcast storm filter",
+      "A link-local APIPA network"
+    ],
+    "correct_index": 0,
+    "explanation": "0.0.0.0/0 (quad-zero route) is the default route ('gateway of last resort') matching all IPv4 addresses."
+  },
+  {
+    "id": 93,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "How many bits make up an IPv6 address?",
+    "options": [
+      "64 bits",
+      "32 bits",
+      "128 bits",
+      "256 bits"
+    ],
+    "correct_index": 2,
+    "explanation": "IPv6 uses 128-bit addresses written as eight 16-bit hexadecimal groups (hextets) separated by colons."
+  },
+  {
+    "id": 94,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "What is the correctly compressed form of 2001:0db8:0000:0000:0000:0042:0000:0100?",
+    "options": [
+      "2001:db8:0:0:0:42::1",
+      "2001:db8::42:0:1",
+      "2001:db8::42:0:100",
+      "2001:db8::42::100"
+    ],
+    "correct_index": 2,
+    "explanation": "Leading zeros in each hextet are removed, and the longest contiguous run of all-zero hextets is replaced once with '::'. Trailing zeros cannot be dropped."
+  },
+  {
+    "id": 95,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "Why is 2001:db8::1::5 an INVALID IPv6 address?",
+    "options": [
+      "The double-colon '::' abbreviation can only appear once in an IPv6 address",
+      "Hexadecimal characters cannot exceed 'f'",
+      "IPv6 addresses cannot contain the digit 8",
+      "Global unicast addresses must end with '::0'"
+    ],
+    "correct_index": 0,
+    "explanation": "Using '::' more than once makes it ambiguous how many zero hextets each '::' represents."
+  },
+  {
+    "id": 96,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "Which IPv6 address type always begins with the fe80::/10 prefix and is valid only on a single local link?",
+    "options": [
+      "Link-Local address",
+      "Global Unicast Address (GUA)",
+      "Unique Local Address (ULA)",
+      "Anycast address"
+    ],
+    "correct_index": 0,
+    "explanation": "Link-Local addresses (fe80::/10) are auto-configured on every IPv6 interface for local-segment communication and are never forwarded by routers."
+  },
+  {
+    "id": 97,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "Which IPv6 prefix range identifies Global Unicast Addresses (GUAs) routable on the public internet?",
+    "options": [
+      "fe80::/10",
+      "ff00::/8",
+      "fc00::/7",
+      "2000::/3"
+    ],
+    "correct_index": 3,
+    "explanation": "IANA currently allocates public Global Unicast Addresses out of 2000::/3 (addresses starting with hex 2 or 3)."
+  },
+  {
+    "id": 98,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "Which IPv6 address type serves private internal networks (similar in role to RFC 1918 IPv4 addresses) using fc00::/7 (typically fd00::/8)?",
+    "options": [
+      "Link-Local Address",
+      "Multicast Address",
+      "Unique Local Address (ULA)",
+      "Loopback Address"
+    ],
+    "correct_index": 2,
+    "explanation": "Unique Local Addresses (fc00::/7, commonly fd00::/8) are meant for private local routing inside an organization and are not routed on the public internet."
+  },
+  {
+    "id": 99,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "Which prefix always identifies an IPv6 Multicast address?",
+    "options": [
+      "fe80::/10",
+      "fd00::/8",
+      "2001::/16",
+      "ff00::/8"
+    ],
+    "correct_index": 3,
+    "explanation": "Every IPv6 multicast address starts with 'ff' (ff00::/8), such as ff02::1 (all nodes) and ff02::2 (all routers)."
+  },
+  {
+    "id": 100,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "What is the IPv6 loopback address (equivalent to IPv4 127.0.0.1)?",
+    "options": [
+      "::/128",
+      "::1/128",
+      "fe80::1",
+      "ff02::1"
+    ],
+    "correct_index": 1,
+    "explanation": "::1 (0000:0000:0000:0000:0000:0000:0000:0001) is the IPv6 loopback address."
+  },
+  {
+    "id": 101,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "In a standard IPv6 /64 LAN prefix, how are the 128 bits divided?",
+    "options": [
+      "32-bit network prefix and 96-bit interface ID",
+      "48-bit network prefix and 80-bit interface ID",
+      "64-bit network/subnet prefix and 64-bit interface ID",
+      "96-bit network prefix and 32-bit interface ID"
+    ],
+    "correct_index": 2,
+    "explanation": "Standard IPv6 host LAN subnets use a /64 split: 64 bits for the network prefix (typically 48-bit global routing + 16-bit subnet) and 64 bits for the interface ID."
+  },
+  {
+    "id": 102,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "How does an IPv6 Anycast address differ from a Multicast address?",
+    "options": [
+      "Anycast delivers a packet to the nearest single interface sharing the address, whereas Multicast delivers to all group members",
+      "Multicast uses ff00::/8, whereas Anycast always uses ::0",
+      "Anycast is only valid inside RFC 1918 IPv4 subnets",
+      "Anycast requires TCP, whereas Multicast only runs over ICMP"
+    ],
+    "correct_index": 0,
+    "explanation": "Multiple servers or routers can share an Anycast address, and routing delivers packets to the topologically closest one."
+  },
+  {
+    "id": 103,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "How does IPv6 replace IPv4 broadcast traffic?",
+    "options": [
+      "IPv6 sends floods using the ::1 loopback address",
+      "IPv6 has no broadcast addresses; it uses Multicast (such as ff02::1 all-nodes)",
+      "IPv6 uses 255.255.255.255 inside an IPv4-mapped header",
+      "IPv6 converts every packet into Anycast on port 67"
+    ],
+    "correct_index": 1,
+    "explanation": "IPv6 eliminated broadcast entirely to reduce unnecessary host interrupts, replacing it with targeted multicast groups."
+  },
+  {
+    "id": 104,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "Which mechanism lets an IPv6 host automatically generate its own Global Unicast Address using Router Advertisement messages without a DHCPv6 server?",
+    "options": [
+      "PAT",
+      "APIPA",
+      "ARP Proxy",
+      "SLAAC (Stateless Address Autoconfiguration)"
+    ],
+    "correct_index": 3,
+    "explanation": "With SLAAC, hosts send Router Solicitation (RS) and receive Router Advertisement (RA) prefixes via ICMPv6 to configure their own addresses."
+  },
+  {
+    "id": 105,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "Which protocol does IPv6 use instead of ARP to resolve IPv6 addresses to Layer 2 MAC addresses?",
+    "options": [
+      "RARP",
+      "IGMP",
+      "NDP (Neighbor Discovery Protocol via ICMPv6)",
+      "DHCPv4"
+    ],
+    "correct_index": 2,
+    "explanation": "Neighbor Discovery Protocol (NDP) uses ICMPv6 Neighbor Solicitation and Neighbor Advertisement messages instead of broadcast ARP."
+  },
+  {
+    "id": 106,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "What is the uncompressed 8-hextet form of the IPv6 address 2001:db8:85a3::8a2e:370:7334?",
+    "options": [
+      "2001:db80:85a3:0000:0000:8a2e:3700:7334",
+      "2001:0db8:85a3:0000:0000:8a2e:0370:7334",
+      "2001:0db8:85a3:0000:8a2e:0370:7334:0000",
+      "2001:0db8:85a3:0000:0000:0000:8a2e:7334"
+    ],
+    "correct_index": 1,
+    "explanation": "Six explicit hextets are shown, so '::' expands to two '0000' hextets, and leading zeros are restored to 4 hex digits per group."
+  },
+  {
+    "id": 107,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "Which IPv6 prefix block is specifically reserved by IETF for documentation and examples (never routed on the internet)?",
+    "options": [
+      "fe80::/10",
+      "ff02::/16",
+      "2001:db8::/32",
+      "fc00::/7"
+    ],
+    "correct_index": 2,
+    "explanation": "2001:db8::/32 (RFC 3849) is reserved purely for documentation, books, and labs."
+  },
+  {
+    "id": 108,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "What does the IPv6 unspecified address ::/128 indicate when used as a source address during initialization?",
+    "options": [
+      "All routers on the local Ethernet segment",
+      "The host does not yet have an assigned IPv6 address (e.g., during Duplicate Address Detection)",
+      "A static default route to the ISP core",
+      "A hardware MAC failure on the NIC"
+    ],
+    "correct_index": 1,
+    "explanation": ":: (all zeros) is the unspecified address used transiently before an interface acquires an address, such as during DAD."
+  },
+  {
+    "id": 109,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "How does the EUI-64 process construct a 64-bit IPv6 interface ID from a 48-bit MAC address?",
+    "options": [
+      "Inserts FFFE in the middle of the MAC address and flips the 7th bit (U/L bit)",
+      "Hashes the MAC address with SHA-256 and keeps the first 64 bits",
+      "Copies the MAC address twice and removes colons",
+      "Pads 16 leading zeros before the MAC address"
+    ],
+    "correct_index": 0,
+    "explanation": "EUI-64 splits the 48-bit MAC in half, inserts hex FFFE, and inverts the 7th (Universal/Local) bit of the first byte."
+  },
+  {
+    "id": 110,
+    "domain": "2.0 Addressing and Subnet Formats",
+    "objective": "2.3 IPv6 & Prefixes",
+    "question": "What is the function of the IPv6 address ff02::2?",
+    "options": [
+      "All-nodes link-local multicast address",
+      "Global DNS root server address",
+      "Loopback interface identifier",
+      "All-routers link-local multicast address"
+    ],
+    "correct_index": 3,
+    "explanation": "ff02::1 targets all IPv6 nodes on the local link, while ff02::2 targets all IPv6 routers on the local link."
+  },
+  {
+    "id": 111,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "What is the maximum standard channel cable length for Gigabit Ethernet over Cat5e/Cat6 twisted-pair copper?",
+    "options": [
+      "550 meters (1,804 feet)",
+      "50 meters (164 feet)",
+      "100 meters (328 feet)",
+      "300 meters (984 feet)"
+    ],
+    "correct_index": 2,
+    "explanation": "IEEE 802.3 Ethernet over UTP (1000BASE-T, 10GBASE-T on Cat6a) specifies a maximum segment length of 100 meters."
+  },
+  {
+    "id": 112,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "Which twisted-pair category is required to support 10 Gbps (10GBASE-T) across the full 100-meter distance?",
+    "options": [
+      "Cat5e",
+      "Cat6a",
+      "Cat3",
+      "Cat5"
+    ],
+    "correct_index": 1,
+    "explanation": "Cat6 supports 10 Gbps only up to ~55 meters (and 1 Gbps to 100 m), while Cat6a supports 10 Gbps across the full 100 m."
+  },
+  {
+    "id": 113,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "Which connector type is standard on modern twisted-pair Ethernet patch cables?",
+    "options": [
+      "BNC",
+      "RJ-11 (6P2C/6P4C)",
+      "RJ-45 (8P8C)",
+      "LC"
+    ],
+    "correct_index": 2,
+    "explanation": "Ethernet uses 8-pin RJ-45 (8P8C) connectors; RJ-11 is smaller and used for analog telephone/DSL lines."
+  },
+  {
+    "id": 114,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "What is the purpose of twisting pairs of copper wires inside a UTP Ethernet cable?",
+    "options": [
+      "To cancel out electromagnetic interference (EMI) and crosstalk between adjacent wire pairs",
+      "To allow optical light pulses to bounce down copper cores",
+      "To increase the DC resistance of the conductor",
+      "To convert half-duplex links into full-duplex links"
+    ],
+    "correct_index": 0,
+    "explanation": "Twisting wire pairs ensures both wires receive roughly equal external noise, allowing differential signaling to cancel crosstalk and EMI."
+  },
+  {
+    "id": 115,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "Which cable jacket rating is required by fire codes when running cables inside air-handling ceiling spaces (above drop ceilings used for HVAC return air)?",
+    "options": [
+      "PVC general-purpose",
+      "Plenum (CMP)",
+      "Direct burial outdoor",
+      "Riser (CMR)"
+    ],
+    "correct_index": 1,
+    "explanation": "Plenum-rated jackets (CMP) resist flame spread and emit minimal toxic smoke, making them mandatory in air-handling plenums."
+  },
+  {
+    "id": 116,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "In a T568B straight-through Ethernet cable, which wire colors occupy pins 1, 2, 3, and 6?",
+    "options": [
+      "White/Green, Green, White/Orange, Orange",
+      "Orange, White/Orange, Green, White/Green",
+      "White/Orange, Orange, White/Green, Green",
+      "White/Blue, Blue, White/Brown, Brown"
+    ],
+    "correct_index": 2,
+    "explanation": "T568B uses White/Orange (1), Orange (2), White/Green (3), Blue (4), White/Blue (5), Green (6), White/Brown (7), Brown (8)."
+  },
+  {
+    "id": 117,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "What distinguishes a crossover Ethernet cable from a straight-through cable?",
+    "options": [
+      "One end uses T568A and the other end uses T568B, swapping transmit and receive pairs",
+      "It only contains four copper wires instead of eight",
+      "It converts RJ-45 signals into multimode fiber",
+      "Both ends reverse pins 1 through 8 completely (1-to-8 rollover)"
+    ],
+    "correct_index": 0,
+    "explanation": "T568A on one end and T568B on the other swaps pins 1/2 with 3/6; modern NICs/switches support Auto-MDIX to adjust automatically."
+  },
+  {
+    "id": 118,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "Which fiber-optic type uses a narrow core (~9 µm) and a laser light source to carry signals over many kilometers?",
+    "options": [
+      "RG-6 coaxial",
+      "Shielded twisted pair (STP)",
+      "Single-mode fiber (SMF)",
+      "Multimode fiber (MMF)"
+    ],
+    "correct_index": 2,
+    "explanation": "Single-mode fiber uses a ~9 µm core with a laser light source, minimizing modal dispersion for long-haul distances (often 10+ km)."
+  },
+  {
+    "id": 119,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "How does Multimode Fiber (MMF) typically differ from Single-mode Fiber (SMF)?",
+    "options": [
+      "MMF has a wider core (~50/62.5 µm), commonly uses LED/VCSEL sources, and suits shorter building/campus runs",
+      "MMF travels farther than SMF (40+ km) using higher-power lasers",
+      "MMF always has a yellow jacket while SMF always has an aqua jacket",
+      "MMF is immune to bending while SMF uses copper conductors"
+    ],
+    "correct_index": 0,
+    "explanation": "MMF has a wider core supporting multiple light modes over shorter campus/data-center distances; SMF typically uses yellow jackets and MMF orange/aqua."
+  },
+  {
+    "id": 120,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "Which small-form-factor duplex fiber connector uses a snap-in latch (similar to an RJ-45 tab) and is standard on Cisco SFP/SFP+ transceivers?",
+    "options": [
+      "DB-9",
+      "F-type coaxial",
+      "ST (Straight Tip)",
+      "LC (Lucent Connector)"
+    ],
+    "correct_index": 3,
+    "explanation": "LC connectors are compact, snap-in duplex connectors widely used on modern SFP, SFP+, and QSFP fiber modules."
+  },
+  {
+    "id": 121,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "Which fiber connector uses a square push-pull body often called 'Subscriber Connector' or 'Square Connector'?",
+    "options": [
+      "LC",
+      "BNC",
+      "ST",
+      "SC"
+    ],
+    "correct_index": 3,
+    "explanation": "SC connectors feature a larger square push-pull housing, while ST uses a round bayonet twist-lock and LC is compact."
+  },
+  {
+    "id": 122,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "Why is fiber-optic cabling chosen for runs between separate buildings or near heavy industrial electrical machinery?",
+    "options": [
+      "Fiber cables can bend at sharp 90-degree angles without signal loss",
+      "Fiber does not require transceivers on Cisco switches",
+      "Fiber delivers 90W PoE power directly to switches",
+      "Complete immunity to EMI/RFI and electrical ground loops, plus longer distance capacity"
+    ],
+    "correct_index": 3,
+    "explanation": "Because fiber carries light pulses over glass/plastic rather than electricity over copper, it is immune to electromagnetic interference and ground-potential differences."
+  },
+  {
+    "id": 123,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "Which cable and connector pair is most commonly used by cable ISPs to deliver DOCSIS broadband internet to a modem?",
+    "options": [
+      "RG-6 coaxial cable with F-type threaded connector",
+      "Cat5e UTP with RJ-11 connector",
+      "Rollover cable with DB-25 connector",
+      "Single-mode fiber with ST connector"
+    ],
+    "correct_index": 0,
+    "explanation": "Residential and business DOCSIS cable internet enters the cable modem over coaxial cable (typically RG-6) with screw-on F-type connectors."
+  },
+  {
+    "id": 124,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "What is the primary purpose of STP (Shielded Twisted Pair) compared to UTP?",
+    "options": [
+      "It enables analog voice transmission over fiber cables",
+      "Metallic foil/braid shielding reduces electromagnetic interference in noisy environments",
+      "It eliminates the need for proper grounding at patch panels",
+      "It doubles the maximum Ethernet run from 100 m to 200 m"
+    ],
+    "correct_index": 1,
+    "explanation": "STP adds foil/braid shielding around pairs or the outer bundle to protect against strong EMI (requiring proper grounding)."
+  },
+  {
+    "id": 125,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.1 Cables & Connectors",
+    "question": "Which type of copper cable reverses pins 1–8 completely (1->8, 2->7, etc.) to connect a PC serial/USB adapter to a Cisco router console port?",
+    "options": [
+      "Crossover cable",
+      "Straight-through cable",
+      "RG-59 coax cable",
+      "Rollover (console) cable"
+    ],
+    "correct_index": 3,
+    "explanation": "A Cisco rollover cable flips pins 1–8 in reverse order for out-of-band RS-232 serial console connections."
+  },
+  {
+    "id": 126,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.2 Wi-Fi, Cellular & Wired",
+    "question": "Which three 2.4 GHz Wi-Fi channels do NOT overlap with each other in North America?",
+    "options": [
+      "Channels 36, 40, and 44",
+      "Channels 1, 6, and 11",
+      "Channels 1, 2, and 3",
+      "Channels 2, 7, and 12"
+    ],
+    "correct_index": 1,
+    "explanation": "In the 2.4 GHz band, each 20/22 MHz channel spans adjacent numbers; channels 1, 6, and 11 are the only three non-overlapping channels."
+  },
+  {
+    "id": 127,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.2 Wi-Fi, Cellular & Wired",
+    "question": "How does the 5 GHz Wi-Fi band compare to the 2.4 GHz band?",
+    "options": [
+      "5 GHz only supports 802.11b up to 11 Mbps",
+      "5 GHz penetrates concrete walls better and travels farther than 2.4 GHz",
+      "5 GHz offers more non-overlapping channels and higher speeds, but shorter range and less wall penetration",
+      "5 GHz uses full-duplex CSMA/CD instead of CSMA/CA"
+    ],
+    "correct_index": 2,
+    "explanation": "Higher frequencies attenuate faster through walls and air, giving 5 GHz shorter reach than 2.4 GHz, while providing much cleaner spectrum."
+  },
+  {
+    "id": 128,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.2 Wi-Fi, Cellular & Wired",
+    "question": "Which IEEE 802.11 standard corresponds to Wi-Fi 6 and introduced OFDMA across 2.4 GHz and 5 GHz (with 6E adding 6 GHz)?",
+    "options": [
+      "802.11ax",
+      "802.11g",
+      "802.11ac",
+      "802.11n"
+    ],
+    "correct_index": 0,
+    "explanation": "802.11n is Wi-Fi 4, 802.11ac is Wi-Fi 5 (5 GHz only), and 802.11ax is Wi-Fi 6/6E."
+  },
+  {
+    "id": 129,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.2 Wi-Fi, Cellular & Wired",
+    "question": "Which medium-access method do Wi-Fi (802.11) networks use to reduce collisions on shared radio frequencies?",
+    "options": [
+      "CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance)",
+      "Token Passing",
+      "CSMA/CD (Collision Detection)",
+      "Full-duplex Ethernet switching"
+    ],
+    "correct_index": 0,
+    "explanation": "Wireless radios generally cannot transmit and receive on the same channel simultaneously to detect collisions, so 802.11 uses CSMA/CA."
+  },
+  {
+    "id": 130,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.2 Wi-Fi, Cellular & Wired",
+    "question": "What is the primary operational advantage of wired Gigabit Ethernet over Wi-Fi for desktop workstations?",
+    "options": [
+      "Wired Ethernet covers 5 km without repeaters",
+      "Wired Ethernet eliminates the need for network switches",
+      "Wired Ethernet does not require MAC or IP addresses",
+      "Dedicated full-duplex bandwidth, lower latency/jitter, and resistance to RF interference"
+    ],
+    "correct_index": 3,
+    "explanation": "Wired Ethernet provides dedicated non-shared full-duplex links with predictable low latency and immunity to Wi-Fi airtime contention."
+  },
+  {
+    "id": 131,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.2 Wi-Fi, Cellular & Wired",
+    "question": "What makes cellular (4G LTE / 5G) useful as a secondary WAN link on an enterprise branch router?",
+    "options": [
+      "Physical path diversity independent of buried street fiber or coax lines",
+      "Cellular always costs less per gigabyte than unlimited fiber",
+      "Cellular eliminates the need for NAT or firewall filtering",
+      "Cellular uses Cat6a twisted-pair cabling to reach the cell tower"
+    ],
+    "correct_index": 0,
+    "explanation": "Cellular WAN failover survives fiber cuts or ISP outages because it uses wireless carrier towers separate from wired street conduits."
+  },
+  {
+    "id": 132,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.2 Wi-Fi, Cellular & Wired",
+    "question": "Which wireless characteristic explains why neighboring microwave ovens or cordless phones often degrade 2.4 GHz Wi-Fi performance?",
+    "options": [
+      "They steal DHCP leases from the wireless router",
+      "They encrypt Wi-Fi beacons with WEP keys",
+      "They emit RF energy in the unlicensed 2.4 GHz ISM band, causing interference",
+      "They switch the access point into 5 GHz DFS mode"
+    ],
+    "correct_index": 2,
+    "explanation": "The 2.4 GHz ISM band is crowded and unlicensed; microwaves, Bluetooth, and older cordless phones create RF noise there."
+  },
+  {
+    "id": 133,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.2 Wi-Fi, Cellular & Wired",
+    "question": "Which IEEE standard family defines Power over Ethernet (PoE / PoE+ / PoE++) for powering access points and IP phones over Cat5e/Cat6?",
+    "options": [
+      "IEEE 802.3af / 802.3at / 802.3bt",
+      "IEEE 802.1X",
+      "IEEE 802.1Q / 802.1D",
+      "IEEE 802.11ac / ax"
+    ],
+    "correct_index": 0,
+    "explanation": "PoE standards (802.3af up to 15.4W, 802.3at PoE+ up to 30W, 802.3bt up to 60–90W) deliver DC power alongside Ethernet data."
+  },
+  {
+    "id": 134,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.2 Wi-Fi, Cellular & Wired",
+    "question": "What is an SSID in an 802.11 wireless network?",
+    "options": [
+      "The 48-bit MAC address of a client NIC",
+      "The human-readable wireless network name advertised or configured on an access point",
+      "The encryption key derived during WPA3 handshake",
+      "The frequency channel number in megahertz"
+    ],
+    "correct_index": 1,
+    "explanation": "The Service Set Identifier (SSID) is the wireless network name (up to 32 bytes) identifying a WLAN."
+  },
+  {
+    "id": 135,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.3 Endpoint Devices",
+    "question": "What are the two halves of a 48-bit (6-byte) burned-in MAC address on a Network Interface Card (NIC)?",
+    "options": [
+      "16-bit VLAN ID and 32-bit serial number",
+      "24-bit OUI (manufacturer) and 24-bit device-specific NIC identifier",
+      "24-bit IP subnet and 24-bit host ID",
+      "32-bit OUI and 16-bit TCP port"
+    ],
+    "correct_index": 1,
+    "explanation": "The first 24 bits (3 bytes) form the Organizationally Unique Identifier (OUI) assigned by IEEE to the vendor; the last 24 bits uniquely identify the interface."
+  },
+  {
+    "id": 136,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.3 Endpoint Devices",
+    "question": "Which Layer 1/Layer 2 component inside a laptop or server converts digital host data into Ethernet frames and physical electrical/optical/RF signals?",
+    "options": [
+      "Default Gateway",
+      "Patch Panel",
+      "DNS Resolver",
+      "Network Interface Card (NIC)"
+    ],
+    "correct_index": 3,
+    "explanation": "The NIC sits at Layers 1 and 2, providing the burned-in MAC address, framing logic, and physical transceiver interface."
+  },
+  {
+    "id": 137,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.3 Endpoint Devices",
+    "question": "How does a modern enterprise VoIP desk phone commonly share a single wall Ethernet jack with a desktop PC?",
+    "options": [
+      "The phone converts PC Ethernet frames into RJ-11 analog voice",
+      "The phone splits the 8 copper wires into two separate 10-Mbps half-duplex cables",
+      "The PC acts as a wireless bridge for the VoIP phone",
+      "The VoIP phone has an integrated 2-port switch connecting to the wall (PoE) and passing data to the PC"
+    ],
+    "correct_index": 3,
+    "explanation": "Enterprise IP phones include an internal mini-switch (often separating Voice and Data VLANs) so one drop serves both phone and PC."
+  },
+  {
+    "id": 138,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.3 Endpoint Devices",
+    "question": "What is a common security and network consideration when deploying IoT endpoint devices (smart cameras, HVAC sensors, badges) on a corporate network?",
+    "options": [
+      "Connecting IoT sensors directly to the router console port",
+      "Disabling DHCP on the entire corporate network",
+      "Placing IoT devices on an isolated VLAN/subnet because many lack frequent OS patching or strong endpoint security",
+      "Assigning every IoT sensor a public routable IP without a firewall"
+    ],
+    "correct_index": 2,
+    "explanation": "IoT endpoints often run embedded firmware with limited security controls, so isolating them in a dedicated VLAN limits lateral risk."
+  },
+  {
+    "id": 139,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.3 Endpoint Devices",
+    "question": "Why should network servers and shared office printers typically receive static IP addresses or DHCP reservations rather than random dynamic leases?",
+    "options": [
+      "Printers and servers cannot send DHCP Discover packets",
+      "Clients and DNS records rely on them having predictable, unchanging IP addresses",
+      "Static IPs double the Ethernet link speed from 1 Gbps to 2 Gbps",
+      "Dynamic DHCP leases expire every 60 seconds"
+    ],
+    "correct_index": 1,
+    "explanation": "Predictable addressing ensures clients, print queues, and firewall rules do not break when leases renew."
+  },
+  {
+    "id": 140,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.3 Endpoint Devices",
+    "question": "Which type of IPv6/MAC privacy feature randomizes a smartphone's Wi-Fi MAC address per SSID?",
+    "options": [
+      "MAC address randomization (private Wi-Fi address)",
+      "ARP spoofing",
+      "Auto-MDIX",
+      "Port security sticky MAC"
+    ],
+    "correct_index": 0,
+    "explanation": "Modern Android and iOS devices randomize MAC addresses per Wi-Fi network by default to reduce passive tracking across hotspots."
+  },
+  {
+    "id": 141,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.3 Endpoint Devices",
+    "question": "What is the primary role of a server endpoint compared to a standard client workstation?",
+    "options": [
+      "A server initiates all DHCP Discover broadcasts for workstations",
+      "A server listens for incoming requests on well-known ports and provides shared resources or services",
+      "A server forwards Layer 2 frames across all collision domains",
+      "A server operates strictly at Layer 1 without an IP address"
+    ],
+    "correct_index": 1,
+    "explanation": "Servers run continuously to provide network services (web, file, DNS, auth) to client endpoints."
+  },
+  {
+    "id": 142,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "Which Windows command displays full IPv4/IPv6 configuration, MAC (Physical) address, DHCP status, and DNS servers for all adapters?",
+    "options": [
+      "ipconfig /flushdns",
+      "net user",
+      "ipconfig /all",
+      "ping -t"
+    ],
+    "correct_index": 2,
+    "explanation": "`ipconfig` shows basic IP/mask/gateway, while `ipconfig /all` adds MAC addresses, DHCP lease times, DHCP server IP, and DNS servers."
+  },
+  {
+    "id": 143,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "On a modern Linux system, which command displays network interfaces, MAC addresses, and assigned IPv4/IPv6 addresses?",
+    "options": [
+      "lsblk",
+      "ip addr (or ip a)",
+      "chmod +x",
+      "grep -r"
+    ],
+    "correct_index": 1,
+    "explanation": "`ip addr` (from iproute2) is the modern Linux command for inspecting interfaces, link state, MACs, and IP addresses."
+  },
+  {
+    "id": 144,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "Which Linux CLI tool lets an administrator inspect or manage NetworkManager profiles and Wi-Fi connections directly from a terminal?",
+    "options": [
+      "diskutil",
+      "ipconfig",
+      "netsh",
+      "nmcli"
+    ],
+    "correct_index": 3,
+    "explanation": "`nmcli` is NetworkManager's command-line client on Linux for bringing connections up/down, checking Wi-Fi SSIDs, and setting static IPs."
+  },
+  {
+    "id": 145,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "What happens on a Windows, Linux, or macOS endpoint if you configure a static IP and subnet mask but leave the Default Gateway field blank?",
+    "options": [
+      "The device can reach hosts on its local subnet, but cannot communicate with remote networks or the internet",
+      "The device cannot receive frames on the local subnet at all",
+      "The NIC disables its MAC address",
+      "The OS automatically switches back to DHCP after 5 seconds"
+    ],
+    "correct_index": 0,
+    "explanation": "Local subnet communication uses ARP and direct Layer 2 delivery; a default gateway is only needed to forward packets off the local subnet."
+  },
+  {
+    "id": 146,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "A laptop can ping 8.8.8.8 successfully, but web browsers fail to load any domain names. Which endpoint setting is most likely misconfigured or unreachable?",
+    "options": [
+      "Default gateway",
+      "Physical duplex setting",
+      "Subnet mask",
+      "DNS server address"
+    ],
+    "correct_index": 3,
+    "explanation": "Reachability to an external IP (8.8.8.8) proves IP, mask, gateway, and internet path work, pointing directly to DNS name resolution."
+  },
+  {
+    "id": 147,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "Which Windows CLI command releases the current DHCP lease and requests a fresh IP configuration?",
+    "options": [
+      "arp -d * followed by netstat -r",
+      "ipconfig /flushdns followed by ipconfig /displaydns",
+      "ipconfig /release followed by ipconfig /renew",
+      "tracert /renew"
+    ],
+    "correct_index": 2,
+    "explanation": "`ipconfig /release` drops the leased IPv4 address, and `ipconfig /renew` initiates a new DHCP request."
+  },
+  {
+    "id": 148,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "On macOS, which GUI location is used to inspect or configure Wi-Fi/Ethernet IP settings, DNS servers, and proxies?",
+    "options": [
+      "Finder -> Go to Folder",
+      "Activity Monitor -> CPU",
+      "Disk Utility -> First Aid",
+      "System Settings -> Network"
+    ],
+    "correct_index": 3,
+    "explanation": "macOS manages interface order, DHCP/Manual IPv4/IPv6, DNS, and proxies under System Settings -> Network."
+  },
+  {
+    "id": 149,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "Which macOS command-line command displays interface configurations including en0 IP and MAC (ether) addresses?",
+    "options": [
+      "ifconfig",
+      "show ip interface brief",
+      "nmcli device show",
+      "ipconfig /all"
+    ],
+    "correct_index": 0,
+    "explanation": "macOS uses BSD-style `ifconfig` (and `networksetup`) in Terminal to view interface IP, subnet mask, status, and MAC address."
+  },
+  {
+    "id": 150,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "On Android and Apple iOS devices, what diagnostic step immediately turns off all cellular, Wi-Fi, and Bluetooth radios before selectively re-enabling Wi-Fi?",
+    "options": [
+      "Enabling Low Power Mode",
+      "Toggling Airplane Mode on, then enabling Wi-Fi",
+      "Clearing browser cookies",
+      "Resetting Screen Time passcode"
+    ],
+    "correct_index": 1,
+    "explanation": "Airplane Mode resets all wireless radios; re-enabling Wi-Fi isolates Wi-Fi testing without cellular data interference."
+  },
+  {
+    "id": 151,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "When troubleshooting a mobile phone on iOS or Android that cannot reach an internal intranet server despite having Wi-Fi bars, what should you check in the Wi-Fi network details?",
+    "options": [
+      "Whether screen auto-brightness is active",
+      "Whether Bluetooth pairing is discoverable",
+      "Whether the device received a valid subnet IP, router/gateway, and internal DNS server (or is stuck on cellular/private relay/169.254)",
+      "Whether NFC payment mode is enabled"
+    ],
+    "correct_index": 2,
+    "explanation": "Checking the Wi-Fi details screen on iOS/Android reveals the leased IP, Subnet Mask, Router (gateway), and DNS servers."
+  },
+  {
+    "id": 152,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "What does the Linux command `ip route` (or `route -n` / Windows `route print`) display?",
+    "options": [
+      "The switch's MAC address table",
+      "All active TCP listening ports",
+      "The Wi-Fi pre-shared key",
+      "The endpoint's local routing table including the default gateway"
+    ],
+    "correct_index": 3,
+    "explanation": "`ip route` shows local subnet routes and the default route (`default via <gateway>`) used for off-subnet traffic."
+  },
+  {
+    "id": 153,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "Which Windows command clears the local DNS resolver cache after a DNS record has recently changed?",
+    "options": [
+      "arp -a",
+      "ipconfig /flushdns",
+      "nbtstat -R",
+      "ipconfig /release"
+    ],
+    "correct_index": 1,
+    "explanation": "`ipconfig /flushdns` purges stale cached DNS entries on Windows so the next lookup queries the configured DNS server fresh."
+  },
+  {
+    "id": 154,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "A user accidentally configures the same static IP as the office default gateway on their workstation. What problem occurs?",
+    "options": [
+      "The router automatically changes its gateway IP to match",
+      "The network doubles its throughput via load balancing",
+      "The switch permanently burns out the RJ-45 port",
+      "IP address conflict causing intermittent drops for the workstation and potentially breaking internet access for others"
+    ],
+    "correct_index": 3,
+    "explanation": "Duplicate IP addresses cause conflicting ARP replies, leading to intermittent connectivity and disruption when colliding with the gateway."
+  },
+  {
+    "id": 155,
+    "domain": "3.0 Endpoints and Media Types",
+    "objective": "3.4 OS Connectivity Setup",
+    "question": "In a small home or office setup without a DHCP server, what happens when a host set to 'Obtain IP address automatically' boots up?",
+    "options": [
+      "It refuses to power on its NIC at Layer 1",
+      "It permanently steals the gateway IP 192.168.1.1",
+      "It sends DHCP Discover broadcasts and falls back to an APIPA 169.254.x.x address (on Windows/macOS)",
+      "It automatically queries Google DNS 8.8.8.8 for an IP"
+    ],
+    "correct_index": 2,
+    "explanation": "When DHCP times out without an offer, the OS falls back to link-local 169.254.0.0/16 addressing."
+  },
+  {
+    "id": 156,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.1 Device Status LEDs",
+    "question": "On a Cisco Catalyst switch front panel, what does a solid green port LED indicate in normal Stat (status) mode?",
+    "options": [
+      "The port is actively blocking a Layer 2 spanning-tree loop",
+      "The switch power supply has failed",
+      "A physical Layer 1 link is established, with no traffic currently transmitting/receiving",
+      "The port has been err-disabled due to a security violation"
+    ],
+    "correct_index": 2,
+    "explanation": "On Cisco switches, solid green means link up without current frame activity; blinking green indicates active data transmission/reception."
+  },
+  {
+    "id": 157,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.1 Device Status LEDs",
+    "question": "On a Cisco switch port, what does a rapidly blinking green port LED indicate?",
+    "options": [
+      "The port is receiving PoE overload",
+      "The link is up and data frames are actively being transmitted or received",
+      "The port is administratively shut down",
+      "The port has a duplex mismatch fault"
+    ],
+    "correct_index": 1,
+    "explanation": "Blinking green signifies active traffic activity on an operational Ethernet link."
+  },
+  {
+    "id": 158,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.1 Device Status LEDs",
+    "question": "On a Cisco Catalyst switch, what does a solid amber (orange) port LED typically indicate in Stat mode?",
+    "options": [
+      "The port is successfully delivering PoE+ power",
+      "The switch is actively saving its configuration to NVRAM",
+      "The port is blocked by Spanning Tree Protocol (STP) or is experiencing a non-forwarding/fault condition",
+      "The port is operating at maximum 10 Gbps full duplex"
+    ],
+    "correct_index": 2,
+    "explanation": "Solid amber indicates the port has physical link but is blocked from forwarding (such as STP alternate/blocking state) or has a hardware/err-disable fault."
+  },
+  {
+    "id": 159,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.1 Device Status LEDs",
+    "question": "On a Cisco switch, what does alternating green and amber flashing on a port LED usually signify?",
+    "options": [
+      "Normal Gigabit link operation",
+      "A link fault such as excessive collisions, CRC errors, alignment errors, or jabber",
+      "Successful trunk negotiation",
+      "Automatic IOS firmware upgrade in progress"
+    ],
+    "correct_index": 1,
+    "explanation": "Alternating green/amber warns of physical or Layer 2 link errors (CRC, late collisions, jabber) or a failing cable/NIC."
+  },
+  {
+    "id": 160,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.1 Device Status LEDs",
+    "question": "A technician plugs an Ethernet cable from a PC into port Gi1/0/12 on a Cisco switch, and the port LED stays completely OFF. What is the most likely immediate cause?",
+    "options": [
+      "The PC lacks an IPv4 default gateway",
+      "STP put the port into blocking mode",
+      "DNS resolution failed on the local router",
+      "No Layer 1 link—bad cable, unplugged far end, powered-off PC, or administratively shutdown port"
+    ],
+    "correct_index": 3,
+    "explanation": "An unlit port LED indicates no Layer 1 carrier signal (cable unplugged/broken, remote NIC off, or port `shutdown`)."
+  },
+  {
+    "id": 161,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.1 Device Status LEDs",
+    "question": "What is the purpose of the physical 'Mode' button on the front of a Cisco Catalyst switch?",
+    "options": [
+      "Erases startup-config immediately on a single quick press",
+      "Forces every port into 10 Mbps half duplex",
+      "Switches the switch between Layer 2 and OSPF routing mode",
+      "Toggles what the port LEDs display (e.g., Link Status, Duplex, Speed, or PoE status)"
+    ],
+    "correct_index": 3,
+    "explanation": "Pressing the Mode button cycles the LED bank indicator (STAT, DUPLX, SPEED, POE) so technicians can inspect port speed, duplex, or PoE state visually."
+  },
+  {
+    "id": 162,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.1 Device Status LEDs",
+    "question": "What does the SYST LED on a Cisco switch indicate when it is solid green vs. amber?",
+    "options": [
+      "Solid green means PoE is active; amber means console cable is attached",
+      "Solid green means DHCP server is running; amber means DNS is down",
+      "Solid green means all trunks are active; amber means VLAN 1 is unused",
+      "Solid green means system operates normally; amber indicates a system POST failure or hardware fault"
+    ],
+    "correct_index": 3,
+    "explanation": "The SYST (System) LED reports overall switch health: solid green = normal operation, blinking green = booting/POST, amber = fault/unusable."
+  },
+  {
+    "id": 163,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.1 Device Status LEDs",
+    "question": "When the Cisco switch Mode LED is switched to 'POE' and a port LED turns blinking amber, what does it indicate?",
+    "options": [
+      "A backup redundant power supply is fully charged",
+      "The port is running at 1000 Mbps full duplex",
+      "PoE power on that port has been denied or shut down due to an overload, short, or power-budget limit",
+      "The connected IP phone is operating normally at 15.4 W"
+    ],
+    "correct_index": 2,
+    "explanation": "In PoE mode, blinking amber/amber-off alerts that PoE power was denied (budget exceeded or fault detected on the powered device)."
+  },
+  {
+    "id": 164,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.1 Device Status LEDs",
+    "question": "What does the RPS LED on a Cisco rack switch represent?",
+    "options": [
+      "Reverse Path Security firewall filter",
+      "Status of an external Redundant Power Supply unit",
+      "Remote Packet Sniffer capture buffer",
+      "Routing Protocol Status for OSPF neighbors"
+    ],
+    "correct_index": 1,
+    "explanation": "RPS stands for Redundant Power System, showing whether a backup power shelf is connected, ready, or supplying power."
+  },
+  {
+    "id": 165,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.2 Network Diagrams & Cabling",
+    "question": "According to a standard campus network topology diagram, what cable type normally connects a switch's SFP uplink port to a distribution switch 300 meters away in another building?",
+    "options": [
+      "RG-6 F-type coaxial cable",
+      "Cat5e UTP straight-through patch cable",
+      "RJ-45 rollover console cable",
+      "Fiber-optic patch cable (with matching SFP transceivers)"
+    ],
+    "correct_index": 3,
+    "explanation": "Copper Ethernet maxes out at 100 meters and SFP cages accept optical transceivers; inter-building 300m uplinks require fiber."
+  },
+  {
+    "id": 166,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.2 Network Diagrams & Cabling",
+    "question": "In a three-tier or collapsed-core enterprise network diagram, which layer directly connects end-user PCs, printers, and wireless access points?",
+    "options": [
+      "Distribution layer",
+      "Core layer",
+      "Access layer",
+      "WAN edge layer"
+    ],
+    "correct_index": 2,
+    "explanation": "Access-layer switches provide endpoint connectivity, PoE, and VLAN membership at the network edge."
+  },
+  {
+    "id": 167,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.2 Network Diagrams & Cabling",
+    "question": "When reading a rack wiring diagram, what is the purpose of a patch panel in an IDF/MDF closet?",
+    "options": [
+      "Supplies PoE++ wattage to Ethernet runs",
+      "Terminates permanent horizontal wall-drop cabling cleanly so short patch cords connect ports to switches",
+      "Acts as a Layer 3 firewall blocking malicious traffic",
+      "Translates IPv4 private addresses into public IPs"
+    ],
+    "correct_index": 1,
+    "explanation": "Patch panels are passive Layer 1 termination blocks separating fixed building structured cabling from flexible switch patch cords."
+  },
+  {
+    "id": 168,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.2 Network Diagrams & Cabling",
+    "question": "On a network diagram showing `Router Gi0/0 ---> Switch Gi1/0/24`, what cable should you connect between those two copper RJ-45 Gigabit ports?",
+    "options": [
+      "DB-9 RS-232 null-modem cable",
+      "Single-mode LC-to-LC fiber cable",
+      "Cisco rollover console cable",
+      "Cat5e/Cat6 straight-through Ethernet patch cable"
+    ],
+    "correct_index": 3,
+    "explanation": "Both ports are Gigabit RJ-45 (different or Auto-MDIX devices), so a standard Cat5e/Cat6 straight-through patch cord connects them."
+  },
+  {
+    "id": 169,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.2 Network Diagrams & Cabling",
+    "question": "If an engineer's diagram specifies connecting an optical SFP-10G-SR transceiver on a switch, which cable must you match to it?",
+    "options": [
+      "RG-6 coaxial cable with BNC connectors",
+      "Single-mode yellow fiber with ST connectors",
+      "Multimode fiber (MMF, typically aqua OM3/OM4) with LC connectors",
+      "Cat6a shielded copper cable with RJ-45 plugs"
+    ],
+    "correct_index": 2,
+    "explanation": "SFP-10G-SR (Short Reach, 850 nm) is a multimode SFP+ optic using duplex LC connectors."
+  },
+  {
+    "id": 170,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.2 Network Diagrams & Cabling",
+    "question": "If an engineer specifies connecting an SFP-10G-LR transceiver across a 5 km campus backbone, which fiber cable is required?",
+    "options": [
+      "Rollover flat satin cable",
+      "Multimode OM1 orange fiber with SC connectors",
+      "Single-mode fiber (SMF, yellow jacket) with LC connectors",
+      "Cat6 unshielded twisted pair"
+    ],
+    "correct_index": 2,
+    "explanation": "SFP-10G-LR (Long Reach, 1310 nm) uses single-mode fiber (yellow jacket) and LC connectors."
+  },
+  {
+    "id": 171,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.2 Network Diagrams & Cabling",
+    "question": "What does an 'MDF' (Main Distribution Frame) represent on a multi-floor building diagram compared to an 'IDF'?",
+    "options": [
+      "A wireless repeater mounted outdoors",
+      "The primary central telecom room housing core routers/servers and ISP demarc, feeding floor IDFs",
+      "A small desk switch under a single employee cubicle",
+      "A logical cloud VPN tunnel endpoint"
+    ],
+    "correct_index": 1,
+    "explanation": "The MDF is the central hub where external ISP lines and core equipment reside; IDFs (Intermediate Distribution Frames) serve individual floors/wings."
+  },
+  {
+    "id": 172,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.2 Network Diagrams & Cabling",
+    "question": "On a physical topology diagram, what does the ISP 'demarc' (demarcation point) signify?",
+    "options": [
+      "The STP root bridge priority value",
+      "The physical boundary where the service provider's responsibility ends and the customer's internal wiring begins",
+      "The default gateway IP inside the DHCP scope",
+      "The wireless controller encryption key"
+    ],
+    "correct_index": 1,
+    "explanation": "The demarcation point separates ISP-maintained infrastructure from customer-maintained internal equipment and cabling."
+  },
+  {
+    "id": 173,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.3 Device Ports",
+    "question": "What is the primary purpose of the dedicated light-blue RJ-45 or USB mini-B/USB-C Console port on a Cisco router or switch?",
+    "options": [
+      "Out-of-band direct CLI management even when IP networking or interfaces are unconfigured or down",
+      "Supplying 60W PoE++ to wireless access points",
+      "Connecting directly to an ISP cable modem",
+      "High-speed 10 Gbps trunking between distribution switches"
+    ],
+    "correct_index": 0,
+    "explanation": "Console ports provide direct local serial terminal access during initial setup, password recovery, or network outages."
+  },
+  {
+    "id": 174,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.3 Device Ports",
+    "question": "What is an SFP (Small Form-Factor Pluggable) cage on a network switch?",
+    "options": [
+      "A dedicated analog telephone jack (RJ-11)",
+      "A legacy parallel printer port",
+      "A specialized cooling fan controller socket",
+      "A modular hot-swappable slot accepting optical fiber or copper transceivers matched to media and distance"
+    ],
+    "correct_index": 3,
+    "explanation": "SFP/SFP+/QSFP slots let administrators insert the exact fiber (SR/LR) or copper transceiver needed for each uplink."
+  },
+  {
+    "id": 175,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.3 Device Ports",
+    "question": "How does a dedicated OOB Management (MGMT / Gi0/0) port on a switch or firewall differ from regular switch ports?",
+    "options": [
+      "It can only speak RS-232 serial protocol",
+      "It carries all user VLAN trunk traffic automatically",
+      "It resides on an isolated management plane/VRF solely for SSH/SNMP/GUI administration",
+      "It converts 120V AC power to DC for PoE"
+    ],
+    "correct_index": 2,
+    "explanation": "A dedicated MGMT port separates administrative management traffic from production user data traffic."
+  },
+  {
+    "id": 176,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.3 Device Ports",
+    "question": "What is the purpose of StackWise ports on the rear of compatible Cisco Catalyst switches?",
+    "options": [
+      "Provide PoE power to ceiling security cameras",
+      "Connect external analog modems for dial-up backup",
+      "Physically interconnect multiple switches with high-speed stacking cables so they operate as one logical switch",
+      "Aggregate ISP BGP peering sessions over the internet"
+    ],
+    "correct_index": 2,
+    "explanation": "StackWise interconnects switches via backplane stacking cables into a single logical unit sharing one control plane and configuration."
+  },
+  {
+    "id": 177,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.3 Device Ports",
+    "question": "On a Cisco router, what was the traditional role of the black 'AUX' RJ-45 port?",
+    "options": [
+      "Attaching a 10G fiber optic uplink",
+      "Powering external PoE access points",
+      "Connecting Gigabit LAN workstations",
+      "Out-of-band remote access via an external dial-up/serial modem"
+    ],
+    "correct_index": 3,
+    "explanation": "The AUX port is an auxiliary serial port designed mainly for attaching an external analog modem for emergency remote recovery."
+  },
+  {
+    "id": 178,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.3 Device Ports",
+    "question": "Why might a switch port labeled 'combo' or 'dual-purpose' have both an RJ-45 jack and an SFP slot sharing one interface number?",
+    "options": [
+      "Only one physical interface (either RJ-45 copper or SFP fiber) can be active on that port at a time",
+      "The RJ-45 port is solely for PoE while the SFP carries packets",
+      "One carries transmit data and the other carries receive data",
+      "Both cables must be plugged in simultaneously to achieve 1 Gbps"
+    ],
+    "correct_index": 0,
+    "explanation": "A dual-purpose combo port offers physical media flexibility, but only one connector of the pair operates at any given moment."
+  },
+  {
+    "id": 179,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.4 Basic Routing Concepts",
+    "question": "At which OSI layer does a traditional router make forwarding decisions?",
+    "options": [
+      "Layer 2 (Data Link layer, using MAC addresses)",
+      "Layer 7 (Application layer)",
+      "Layer 3 (Network layer, using destination IP addresses)",
+      "Layer 1 (Physical layer)"
+    ],
+    "correct_index": 2,
+    "explanation": "Routers inspect the Layer 3 destination IP address and consult their routing table to choose the next hop and exit interface."
+  },
+  {
+    "id": 180,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.4 Basic Routing Concepts",
+    "question": "When a router receives a packet whose destination IP matches multiple entries in its routing table (e.g., 10.1.0.0/16, 10.1.4.0/24, and 0.0.0.0/0), which route does it select?",
+    "options": [
+      "10.1.4.0/24 (Longest Prefix Match)",
+      "It sends duplicate copies down all three routes",
+      "10.1.0.0/16 (Shortest prefix is always faster)",
+      "0.0.0.0/0 (Default route always takes precedence)"
+    ],
+    "correct_index": 0,
+    "explanation": "Routers always use Longest Prefix Match: the route with the most matching network bits (/24 beats /16, which beats /0)."
+  },
+  {
+    "id": 181,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.4 Basic Routing Concepts",
+    "question": "What happens to an IPv4 packet's source/destination MAC addresses vs. source/destination IP addresses as it crosses a router?",
+    "options": [
+      "MAC addresses stay identical end-to-end while IPs change at every switch",
+      "Routers strip the IP header and forward purely by MAC address",
+      "Layer 2 MAC addresses change at every router hop, while Layer 3 source and destination IPs remain unchanged (unless NAT occurs)",
+      "Both IP and MAC addresses are completely rewritten at every hop"
+    ],
+    "correct_index": 2,
+    "explanation": "Routers rewrite Layer 2 frame headers for the next physical link while preserving the end-to-end Layer 3 IP addresses (absent NAT)."
+  },
+  {
+    "id": 182,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.4 Basic Routing Concepts",
+    "question": "What role does a Default Gateway play for an endpoint host?",
+    "options": [
+      "It switches frames within the same VLAN",
+      "It is the local router IP interface that forwards packets destined outside the host's local subnet",
+      "It translates hostnames into IP addresses like DNS",
+      "It assigns dynamic IP leases like a DHCP server"
+    ],
+    "correct_index": 1,
+    "explanation": "Hosts ARP for their default gateway's MAC address whenever the destination IP is on a different subnet."
+  },
+  {
+    "id": 183,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.4 Basic Routing Concepts",
+    "question": "What happens if a router receives a packet whose destination IP matches NO entry in its routing table (and no default route exists)?",
+    "options": [
+      "The router floods the packet out every interface like a switch",
+      "The router drops the packet and typically sends an ICMP Destination Unreachable message back to the source",
+      "The router converts the packet into a Layer 2 STP frame",
+      "The router broadcasts an ARP request onto the internet"
+    ],
+    "correct_index": 1,
+    "explanation": "Unlike switches that flood unknown MACs, routers drop unroutable packets if there is no matching or default route."
+  },
+  {
+    "id": 184,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.4 Basic Routing Concepts",
+    "question": "How do static routes differ from dynamic routing protocols (such as OSPF)?",
+    "options": [
+      "Static routes only forward IPv6 traffic",
+      "Static routes require OSPF area 0, while dynamic routes require manual entry per hop",
+      "Static routes are manually configured and do not auto-reroute on topology failure, while dynamic protocols share reachability and adapt automatically",
+      "Dynamic routing protocols eliminate the need for IP subnets"
+    ],
+    "correct_index": 2,
+    "explanation": "Static routing gives deterministic control for small/stub paths; dynamic protocols (like OSPF) automatically discover neighbors and converge around link outages."
+  },
+  {
+    "id": 185,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.4 Basic Routing Concepts",
+    "question": "What prevents an IP packet from looping endlessly between misconfigured routers?",
+    "options": [
+      "Frame Check Sequence (FCS)",
+      "The Time-to-Live (TTL / IPv6 Hop Limit) field, which decrements by 1 at each router hop until 0 drops the packet",
+      "MAC address aging timers",
+      "Spanning Tree Protocol (STP) BPDUs"
+    ],
+    "correct_index": 1,
+    "explanation": "Each router decrements IPv4 TTL (or IPv6 Hop Limit); when it hits 0, the router discards the packet and replies with ICMP Time Exceeded."
+  },
+  {
+    "id": 186,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.4 Basic Routing Concepts",
+    "question": "What is 'Router-on-a-Stick' (inter-VLAN routing)?",
+    "options": [
+      "A static default route pointing to 127.0.0.1",
+      "A single physical router interface divided into subinterfaces over an 802.1Q trunk to route traffic between multiple VLANs",
+      "Two routers stacked via StackWise cables",
+      "A USB pocket router powered directly by a laptop"
+    ],
+    "correct_index": 1,
+    "explanation": "Router-on-a-stick uses 802.1Q subinterfaces (e.g., Gi0/0.10, Gi0/0.20) on one trunked physical link to route among VLANs."
+  },
+  {
+    "id": 187,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.4 Basic Routing Concepts",
+    "question": "Which metric/concept determines which routing source a Cisco router trusts most when both a static route and OSPF advertise the exact same prefix?",
+    "options": [
+      "Administrative Distance (lower AD wins; static = 1, OSPF = 110)",
+      "Port Speed",
+      "TCP Window Size",
+      "Interface MTU"
+    ],
+    "correct_index": 0,
+    "explanation": "Administrative Distance ranks trustworthiness of routing sources (Connected=0, Static=1, EIGRP=90, OSPF=110, RIP=120)."
+  },
+  {
+    "id": 188,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.4 Basic Routing Concepts",
+    "question": "Which two route types appear automatically in a router's table as soon as an interface has an IP address configured and is up/up?",
+    "options": [
+      "Connected (C) and Local host (L) routes",
+      "RIP (R) and EIGRP (D)",
+      "Static (S) and OSPF (O)",
+      "Default (*) and BGP (B)"
+    ],
+    "correct_index": 0,
+    "explanation": "Bringing up an IP-configured interface immediately installs its subnet as Connected (C) and its /32 interface IP as Local (L)."
+  },
+  {
+    "id": 189,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.5 Basic Switching Concepts",
+    "question": "How does a Layer 2 Ethernet switch learn which MAC addresses live behind each switch port?",
+    "options": [
+      "It inspects the SOURCE MAC address of every incoming frame and records it with the ingress port in its MAC table",
+      "It queries the local DNS server every 10 seconds",
+      "It requires every workstation MAC to be typed manually by an admin",
+      "It inspects the DESTINATION IP address of incoming packets"
+    ],
+    "correct_index": 0,
+    "explanation": "Switches learn dynamically from the source MAC of incoming frames and age entries out after inactivity (typically 300 seconds)."
+  },
+  {
+    "id": 190,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.5 Basic Switching Concepts",
+    "question": "What action does a Layer 2 switch take when it receives a unicast frame whose DESTINATION MAC address is NOT yet in its MAC address table?",
+    "options": [
+      "Sends an ARP reply on behalf of the destination host",
+      "Forwards the frame exclusively to the default gateway",
+      "Floods the frame out all other ports in the same VLAN except the incoming port",
+      "Drops the frame immediately and sends ICMP Unreachable"
+    ],
+    "correct_index": 2,
+    "explanation": "Unknown unicast frames (as well as broadcast/multicast frames) are flooded to every port in that VLAN except the ingress port."
+  },
+  {
+    "id": 191,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.5 Basic Switching Concepts",
+    "question": "How do modern switches differ from legacy Ethernet hubs regarding collision domains?",
+    "options": [
+      "Switches combine all ports into one giant collision domain",
+      "Each switch port creates a separate collision domain (and full-duplex removes collisions entirely), whereas a hub puts all ports in one shared collision domain",
+      "Switches forward traffic using Layer 3 IP addresses",
+      "Hubs create separate broadcast domains on every port"
+    ],
+    "correct_index": 1,
+    "explanation": "Every port on a switch is its own micro-segmented collision domain; full-duplex twisted pair further eliminates collisions."
+  },
+  {
+    "id": 192,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.5 Basic Switching Concepts",
+    "question": "What is the primary role of VLANs (Virtual Local Area Networks) on switches?",
+    "options": [
+      "Encrypt wireless frames between laptops and access points",
+      "Replace IP addressing completely on enterprise LANs",
+      "Logically segment a physical switch into multiple isolated broadcast domains for security, performance, and organization",
+      "Increase physical Cat5e cable length beyond 100 meters"
+    ],
+    "correct_index": 2,
+    "explanation": "VLANs isolate Layer 2 broadcast traffic (like ARP and DHCP) between departments (e.g., Voice, Staff, Guest, IoT) on shared switch hardware."
+  },
+  {
+    "id": 193,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.5 Basic Switching Concepts",
+    "question": "Which IEEE standard defines VLAN tagging on switch-to-switch trunk links?",
+    "options": [
+      "IEEE 802.3af",
+      "IEEE 802.1X",
+      "IEEE 802.11ax",
+      "IEEE 802.1Q"
+    ],
+    "correct_index": 3,
+    "explanation": "IEEE 802.1Q inserts a 4-byte tag containing the 12-bit VLAN ID into Ethernet frames traversing trunk links."
+  },
+  {
+    "id": 194,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.5 Basic Switching Concepts",
+    "question": "On an 802.1Q trunk link, how are frames belonging to the Native VLAN (default VLAN 1) handled by default?",
+    "options": [
+      "They are sent untagged across the trunk link",
+      "They are double-tagged with VLAN 4095",
+      "They are dropped immediately by both switches",
+      "They are converted into Layer 3 OSPF hellos"
+    ],
+    "correct_index": 0,
+    "explanation": "Frames in the Native VLAN carry no 802.1Q tag on the trunk; both ends of a trunk must agree on the same native VLAN."
+  },
+  {
+    "id": 195,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.5 Basic Switching Concepts",
+    "question": "What critical problem does Spanning Tree Protocol (STP / 802.1D / RSTP 802.1w) prevent in switched networks with redundant links?",
+    "options": [
+      "Weak Wi-Fi WPA2 passphrases",
+      "DNS cache poisoning attacks",
+      "Layer 2 broadcast storms, MAC table instability, and infinite frame loops",
+      "IPv4 public address exhaustion"
+    ],
+    "correct_index": 2,
+    "explanation": "Because Layer 2 frames have no TTL field, physical switch loops cause endless broadcast loops unless STP blocks redundant paths."
+  },
+  {
+    "id": 196,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.5 Basic Switching Concepts",
+    "question": "What is the difference between a switch 'access port' and a 'trunk port'?",
+    "options": [
+      "An access port belongs to a single data VLAN (for endpoints); a trunk port carries traffic for multiple VLANs between switches/routers/APs",
+      "Access ports only run at 10 Mbps; trunk ports run at 10 Gbps",
+      "Trunk ports disable MAC learning completely",
+      "Access ports carry fiber only; trunk ports carry copper only"
+    ],
+    "correct_index": 0,
+    "explanation": "Endpoints normally attach to untagged access ports in one VLAN, while inter-switch links use tagged trunk ports."
+  },
+  {
+    "id": 197,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.5 Basic Switching Concepts",
+    "question": "What causes a 'duplex mismatch' when one end of an Ethernet link is forced to full duplex and the other end falls back to half duplex?",
+    "options": [
+      "The switch automatically creates a new VLAN",
+      "The link silently switches to Wi-Fi backup",
+      "Throughput doubles beyond rated port speed",
+      "Late collisions, FCS errors, and severely degraded throughput on the link"
+    ],
+    "correct_index": 3,
+    "explanation": "Hardcoding one side full-duplex disables auto-negotiation, causing the peer to default to half-duplex and experience late collisions."
+  },
+  {
+    "id": 198,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.5 Basic Switching Concepts",
+    "question": "How does a Layer 3 (multilayer) switch differ from a standard Layer 2 switch?",
+    "options": [
+      "A Layer 3 switch has no MAC address table",
+      "A Layer 3 switch cannot support PoE+",
+      "A Layer 3 switch can only connect to coaxial cable",
+      "A Layer 3 switch can route packets between VLANs (via SVIs) in hardware as well as switch Layer 2 frames"
+    ],
+    "correct_index": 3,
+    "explanation": "Multilayer switches combine high-speed ASIC Layer 2 switching with Layer 3 IP routing (SVIs and routed ports)."
+  },
+  {
+    "id": 199,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.5 Basic Switching Concepts",
+    "question": "What happens when a switch receives an Ethernet broadcast frame (destination FF:FF:FF:FF:FF:FF) on an access port in VLAN 20?",
+    "options": [
+      "It forwards the frame only out the single lowest-numbered port",
+      "It forwards the frame out all other active ports assigned to VLAN 20, including trunks allowing VLAN 20, but NOT into VLAN 10",
+      "It floods the frame into every VLAN including VLAN 10 and VLAN 30",
+      "It discards the frame because broadcasts are blocked at Layer 2"
+    ],
+    "correct_index": 1,
+    "explanation": "Broadcasts remain strictly scoped within their own VLAN (broadcast domain)."
+  },
+  {
+    "id": 200,
+    "domain": "4.0 Infrastructure",
+    "objective": "4.5 Basic Switching Concepts",
+    "question": "What is PortFast (or edge port mode) used for on Cisco switch access ports connected to user PCs?",
+    "options": [
+      "Overclocks a 1 Gbps port to 2.5 Gbps",
+      "Disables all firewall rules on the connected PC",
+      "Converts the access port into a trunk port automatically",
+      "Transitions the port immediately to STP forwarding state without waiting 30+ seconds through listening/learning delays"
+    ],
+    "correct_index": 3,
+    "explanation": "PortFast skips initial STP delay on endpoint ports so DHCP and PXE boot succeed immediately upon link-up."
+  },
+  {
+    "id": 201,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.1 Troubleshooting & Help Desk",
+    "question": "What is the recommended FIRST step in structured network troubleshooting before changing settings or replacing cables?",
+    "options": [
+      "Reboot every router in the building",
+      "Immediately replace the core switch",
+      "Identify the problem by gathering information, interviewing the user, and checking symptoms/recent changes",
+      "Close the help desk ticket as cannot reproduce"
+    ],
+    "correct_index": 2,
+    "explanation": "Accurate scoping (who is affected, what changed, error messages, physical symptoms) saves time and prevents making outages worse."
+  },
+  {
+    "id": 202,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.1 Troubleshooting & Help Desk",
+    "question": "During an outage call, why should a help desk technician ask 'Is anyone else nearby experiencing the same issue?'",
+    "options": [
+      "To bypass change management policies",
+      "To determine the scope of the problem—isolating a single endpoint fault from a switch, VLAN, AP, or WAN outage",
+      "To skip verifying IP configuration on the caller's laptop",
+      "To assign blame to the employee who opened the ticket first"
+    ],
+    "correct_index": 1,
+    "explanation": "Knowing whether 1 user, 1 floor, or the whole site is down immediately narrows the fault from endpoint vs. IDF switch vs. core/ISP."
+  },
+  {
+    "id": 203,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.1 Troubleshooting & Help Desk",
+    "question": "After applying a fix that restores user connectivity, what essential final step completes troubleshooting methodology?",
+    "options": [
+      "Verify full system functionality, test preventative measures, and document findings/root cause in the ticket",
+      "Leave the temporary debug mode enabled indefinitely",
+      "Delete all system logs to free flash storage",
+      "Immediately apply unrelated firmware upgrades without notice"
+    ],
+    "correct_index": 0,
+    "explanation": "Verification confirms no side effects were introduced, and thorough ticket documentation builds a searchable knowledge base."
+  },
+  {
+    "id": 204,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.1 Troubleshooting & Help Desk",
+    "question": "When testing a hypothesis during troubleshooting, why should you test one variable/change at a time?",
+    "options": [
+      "Because help desk software rejects tickets with multiple entries",
+      "Because Cisco IOS only accepts one CLI command per day",
+      "Because changing two things at once clears the MAC address table permanently",
+      "So you know with certainty which change fixed (or worsened) the issue and can cleanly roll back if needed"
+    ],
+    "correct_index": 3,
+    "explanation": "Changing multiple settings simultaneously obscures the real root cause and complicates rollback."
+  },
+  {
+    "id": 205,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.1 Troubleshooting & Help Desk",
+    "question": "In a help desk ticketing workflow, when should a Tier 1 technician escalate a ticket to Tier 2/Network Engineering?",
+    "options": [
+      "Immediately upon reading the subject line without asking any questions",
+      "Before checking if the user's Ethernet cable is plugged in",
+      "Only after waiting 48 hours without touching the ticket",
+      "After performing documented initial triage (scope, Layer 1 checks, ipconfig/ping) and confirming the issue exceeds Tier 1 access or authority"
+    ],
+    "correct_index": 3,
+    "explanation": "Good escalation pairs clear troubleshooting notes (IP, MAC, switch port, test outputs) with timely handoff when privileged router/firewall access is required."
+  },
+  {
+    "id": 206,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.1 Troubleshooting & Help Desk",
+    "question": "What does a 'bottom-up' troubleshooting approach mean in OSI terms?",
+    "options": [
+      "Starting at Layer 1 (cables, power, link lights), then checking Layer 2, Layer 3, up to Layer 7 applications",
+      "Always starting with BGP routing policies first",
+      "Replacing the user's web browser before checking if the PC is powered on",
+      "Rewriting application source code before running ping"
+    ],
+    "correct_index": 0,
+    "explanation": "Bottom-up checks physical cables/LEDs first, then MAC/VLAN, IP/routing, and finally DNS/application ports."
+  },
+  {
+    "id": 207,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.1 Troubleshooting & Help Desk",
+    "question": "What key information should ALWAYS be recorded in an effective support ticket?",
+    "options": [
+      "The user's plaintext password and personal phone PIN",
+      "Affected user/asset, exact symptoms, scope, recent changes, troubleshooting steps/outputs, and resolution",
+      "Full unredacted packet captures of unrelated employees' banking sessions",
+      "Only 'fixed' with no further explanation"
+    ],
+    "correct_index": 1,
+    "explanation": "Complete non-sensitive documentation speeds up escalation and prevents repeat troubleshooting on recurring problems."
+  },
+  {
+    "id": 208,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.1 Troubleshooting & Help Desk",
+    "question": "If an implemented fix fails to resolve the issue during troubleshooting, what is the best next action?",
+    "options": [
+      "Power off the building's main breaker",
+      "Leave the broken experimental change active and try random commands on top of it",
+      "Mark the ticket resolved and ask the user to retry next week",
+      "Undo/roll back the failed change (if needed) and establish a new theory—or escalate"
+    ],
+    "correct_index": 3,
+    "explanation": "Reverting unsuccessful changes prevents stacked configuration mistakes before testing the next hypothesis."
+  },
+  {
+    "id": 209,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.2 Packet Capture & Wireshark",
+    "question": "In Wireshark, what is the difference between a Capture Filter and a Display Filter?",
+    "options": [
+      "Capture Filters only work on saved files, not live interfaces",
+      "Capture Filters decrypt HTTPS TLS sessions automatically, while Display Filters block firewall ports",
+      "Display Filters drop packets on the live wire before reaching the NIC",
+      "A Capture Filter limits which packets are recorded to memory/disk (BPF syntax), while a Display Filter hides non-matching packets from an already captured trace"
+    ],
+    "correct_index": 3,
+    "explanation": "Capture filters (e.g., `host 10.0.0.5`) trim incoming traffic before recording; display filters (e.g., `ip.addr == 10.0.0.5`) filter the view non-destructively."
+  },
+  {
+    "id": 210,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.2 Packet Capture & Wireshark",
+    "question": "What is the default modern file format extension when saving a packet capture in Wireshark?",
+    "options": [
+      ".docx",
+      ".pcapng (or .pcap)",
+      ".ios",
+      ".tar.gz"
+    ],
+    "correct_index": 1,
+    "explanation": "Wireshark saves captures natively as `.pcapng` (PCAP Next Generation) or legacy `.pcap` so engineers can reopen and analyze traces."
+  },
+  {
+    "id": 211,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.2 Packet Capture & Wireshark",
+    "question": "Which Wireshark display filter isolates DNS traffic (port 53) or HTTP traffic in the packet list pane?",
+    "options": [
+      "`SELECT * FROM dns`",
+      "`filter:dns=true`",
+      "`show ip dns`",
+      "`dns` or `tcp.port == 80` (not `=` single equals)"
+    ],
+    "correct_index": 3,
+    "explanation": "Wireshark display filters use double equals (`==`) and protocol names such as `dns`, `icmp`, `arp`, `tcp.port == 443`, or `ip.addr == 192.168.1.10`."
+  },
+  {
+    "id": 212,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.2 Packet Capture & Wireshark",
+    "question": "Why does Wireshark enable 'promiscuous mode' on a wired NIC during live capture?",
+    "options": [
+      "To convert encrypted TLS payloads back into plaintext automatically",
+      "To transmit spoofed DHCP offers automatically",
+      "To bypass physical switch port security and read every VLAN across the campus",
+      "So the NIC passes ALL frames arriving on that port up to Wireshark, not just frames addressed to its own MAC"
+    ],
+    "correct_index": 3,
+    "explanation": "Normally a NIC drops unicast frames for other MACs; promiscuous mode captures all frames hitting the capture interface."
+  },
+  {
+    "id": 213,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.2 Packet Capture & Wireshark",
+    "question": "When capturing traffic on a switched Ethernet LAN to observe another host's packets, what switch feature copies traffic from one port/VLAN to your capture port?",
+    "options": [
+      "PortFast",
+      "DHCP Snooping",
+      "HSRP",
+      "SPAN (Switched Port Analyzer / Port Mirroring)"
+    ],
+    "correct_index": 3,
+    "explanation": "Because switches only send unicast frames to the destination MAC port, an engineer configures SPAN / port mirroring to copy traffic to the analyzer."
+  },
+  {
+    "id": 214,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.2 Packet Capture & Wireshark",
+    "question": "In a Wireshark capture, you see repeated TCP `[SYN]` packets from a client to 10.20.30.40:443 with zero `[SYN, ACK]` replies. What does this tell you?",
+    "options": [
+      "The TCP connection is blocked by a firewall, dropped en route, or the server IP/port is unreachable",
+      "TLS encryption succeeded and the webpage finished loading",
+      "The client's NIC cable is physically unplugged",
+      "DNS failed to resolve the server hostname"
+    ],
+    "correct_index": 0,
+    "explanation": "Seeing outbound SYNs leaves the host (confirming DNS + NIC), while missing SYN-ACKs points to routing drops, firewall blocking, or a down server."
+  },
+  {
+    "id": 215,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.2 Packet Capture & Wireshark",
+    "question": "In Wireshark, what feature lets you reassemble and read the entire back-and-forth payload of an unencrypted HTTP or Telnet conversation cleanly?",
+    "options": [
+      "File -> Export Objects -> SMB",
+      "Statistics -> I/O Graph",
+      "Right-click a packet -> Follow -> TCP Stream",
+      "Analyze -> Enable Promiscuous Mode"
+    ],
+    "correct_index": 2,
+    "explanation": "'Follow -> TCP Stream' applies a stream filter and displays the complete bidirectional session text/hex in order."
+  },
+  {
+    "id": 216,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.2 Packet Capture & Wireshark",
+    "question": "In a Wireshark capture, if you see TCP `[SYN]` followed immediately by `[RST, ACK]` from the server on port 8080, what does that mean?",
+    "options": [
+      "The server host is reachable, but nothing is listening on TCP port 8080 (or an active firewall rejected it)",
+      "ARP failed to resolve the default gateway",
+      "The server accepted the connection and transferred the file",
+      "The Ethernet cable has a broken wire pair"
+    ],
+    "correct_index": 0,
+    "explanation": "A `[RST, ACK]` in reply to `[SYN]` indicates the server's TCP stack is alive and reachable, but the requested port is closed."
+  },
+  {
+    "id": 217,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.3 Diagnostic Commands",
+    "question": "What does pinging `127.0.0.1` (or `::1`) verify during endpoint troubleshooting?",
+    "options": [
+      "That the default gateway router is reachable",
+      "That the local Ethernet cable is plugged into the switch",
+      "That the local host's TCP/IP software stack is initialized and functioning properly",
+      "That external DNS resolution is working"
+    ],
+    "correct_index": 2,
+    "explanation": "Loopback ping tests the local OS TCP/IP stack without sending any traffic onto the physical network medium."
+  },
+  {
+    "id": 218,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.3 Diagnostic Commands",
+    "question": "What command traces the Layer 3 router hops between your computer and a remote destination by incrementing TTL values?",
+    "options": [
+      "`tracert` (Windows) / `traceroute` (Linux and macOS)",
+      "`netstat -an`",
+      "`nslookup`",
+      "`arp -a`"
+    ],
+    "correct_index": 0,
+    "explanation": "`tracert`/`traceroute` sends probes starting at TTL=1, incrementing TTL by 1 each step so intermediate routers return ICMP Time Exceeded."
+  },
+  {
+    "id": 219,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.3 Diagnostic Commands",
+    "question": "While running `traceroute` to an external website, hop 4 shows `* * *`, while hops 5 through 10 complete normally to the destination. What does `* * *` at hop 4 indicate?",
+    "options": [
+      "The network path is completely broken at hop 4 and traffic never reached the server",
+      "Your local NIC failed at Layer 1",
+      "DNS resolved the wrong IP address",
+      "Router 4 is deprioritizing or blocking ICMP Time Exceeded replies, even though it is forwarding traffic normally"
+    ],
+    "correct_index": 3,
+    "explanation": "Because later hops succeeded, hop 4 is routing packets properly—it just doesn't send back ICMP TTL-expired probes."
+  },
+  {
+    "id": 220,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.3 Diagnostic Commands",
+    "question": "Which command queries a DNS server directly to troubleshoot whether a hostname resolves to the expected IP address?",
+    "options": [
+      "`nslookup` (or `dig` on Linux/macOS)",
+      "`ping 127.0.0.1`",
+      "`arp -a`",
+      "`route print`"
+    ],
+    "correct_index": 0,
+    "explanation": "`nslookup` (all OSes) and `dig` (Linux/macOS) display the querying DNS server and returned A/AAAA/MX/PTR records."
+  },
+  {
+    "id": 221,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.3 Diagnostic Commands",
+    "question": "What does `arp -a` (or `ip neigh` on Linux) display?",
+    "options": [
+      "The host's local ARP cache mapping IPv4 addresses to recently resolved MAC addresses",
+      "The Cisco switch's CDP neighbor list",
+      "All open TCP listening sockets",
+      "The wireless encryption algorithm"
+    ],
+    "correct_index": 0,
+    "explanation": "`arp -a` / `ip neigh` reveals known IP-to-MAC resolutions on the local subnet, helpful for spotting duplicate IPs or ARP spoofing."
+  },
+  {
+    "id": 222,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.3 Diagnostic Commands",
+    "question": "Which command displays active network connections, listening TCP/UDP ports, and socket states on an endpoint?",
+    "options": [
+      "`ipconfig /flushdns`",
+      "`show cdp neighbors`",
+      "`tracert -d`",
+      "`netstat -an` (or `ss -tunap` on Linux)"
+    ],
+    "correct_index": 3,
+    "explanation": "`netstat` (and modern Linux `ss`) inspects listening ports and ESTABLISHED/TIME_WAIT connections on the endpoint."
+  },
+  {
+    "id": 223,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.3 Diagnostic Commands",
+    "question": "In Windows `ping` output, what does `Reply from 192.168.1.1: Destination host unreachable` typically indicate?",
+    "options": [
+      "The remote server responded in under 1 millisecond",
+      "The target host is online and dropped only HTTP traffic",
+      "The DNS server returned an IPv6 address",
+      "No ARP resolution or no route exists to the target (often reported by the local host or an intermediate router)"
+    ],
+    "correct_index": 3,
+    "explanation": "`Destination host unreachable` (from your own IP or a router) means Layer 2 ARP or Layer 3 routing failed to find a path to that host."
+  },
+  {
+    "id": 224,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.3 Diagnostic Commands",
+    "question": "In `ping` output, how does `Request timed out` differ from `Destination host unreachable`?",
+    "options": [
+      "`Request timed out` means the Ethernet cable is physically unplugged",
+      "`Request timed out` means the Echo Request left (or was routed) but no Echo Reply came back before timeout (e.g., silent drop/firewall)",
+      "`Request timed out` proves the remote service returned HTTP 200 OK",
+      "`Destination host unreachable` always indicates a DNS failure"
+    ],
+    "correct_index": 1,
+    "explanation": "A timeout usually indicates the packet was silently discarded by a host firewall, dead remote host, or asymmetric return path."
+  },
+  {
+    "id": 225,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.3 Diagnostic Commands",
+    "question": "Which flag prevents `tracert` (Windows) or `traceroute` (Linux) from wasting time performing reverse DNS lookups on every intermediate hop?",
+    "options": [
+      "`-a`",
+      "`-d` (Windows `tracert -d`) or `-n` (Linux/macOS `traceroute -n`)",
+      "`-f`",
+      "`-r`"
+    ],
+    "correct_index": 1,
+    "explanation": "Adding `-d` on Windows or `-n` on Linux/macOS prints raw IP addresses immediately without waiting on reverse PTR DNS lookups."
+  },
+  {
+    "id": 226,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.3 Diagnostic Commands",
+    "question": "If `ping 127.0.0.1` succeeds, `ping <own IP>` succeeds, and `ping <default gateway>` FAILS, where does the problem likely sit?",
+    "options": [
+      "Inside the application layer browser cache",
+      "With an external website's web server certificate",
+      "With the ISP's remote DNS root server",
+      "Between the endpoint and the local LAN/gateway (cable, Wi-Fi association, wrong IP/mask, switch port/VLAN, or down gateway)"
+    ],
+    "correct_index": 3,
+    "explanation": "Failure to ping the local gateway points to local Layer 1–3 connectivity on the access segment."
+  },
+  {
+    "id": 227,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.3 Diagnostic Commands",
+    "question": "In Linux `ping`, why does `ping 8.8.8.8` continue running indefinitely unless stopped, unlike Windows `ping`?",
+    "options": [
+      "Linux `ping` runs continuously by default until Ctrl+C (or `-c <count>` is passed), whereas Windows sends 4 pings by default",
+      "Windows `ping` only works on IPv6",
+      "Linux `ping` waits 60 seconds between packets",
+      "Linux `ping` uses TCP port 80 instead of ICMP"
+    ],
+    "correct_index": 0,
+    "explanation": "On Linux/macOS, pass `-c 4` to send four probes; on Windows, pass `-t` to ping continuously."
+  },
+  {
+    "id": 228,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.4 Device Access & Data",
+    "question": "When configuring a serial terminal emulator (PuTTY, screen, minicom) to connect to a Cisco router console port, what are the standard default serial settings?",
+    "options": [
+      "9600 baud, 16 data bits, hardware AES parity",
+      "1200 baud, 8 data bits, odd parity, 1 stop bit",
+      "9600 baud, 8 data bits, no parity, 1 stop bit, no flow control (9600 8-N-1)",
+      "115200 baud, 7 data bits, even parity, 2 stop bits"
+    ],
+    "correct_index": 2,
+    "explanation": "Cisco IOS console ports default to 9600 bps, 8 data bits, None parity, 1 stop bit, and None flow control."
+  },
+  {
+    "id": 229,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.4 Device Access & Data",
+    "question": "What is the key difference between in-band management and out-of-band (OOB) management of a Cisco device?",
+    "options": [
+      "In-band only works when the switch is powered off",
+      "OOB transmits frames faster than 100 Gbps",
+      "In-band uses the production data network (SSH/HTTPS/SNMP), while out-of-band uses a separate console/MGMT path independent of production traffic",
+      "In-band requires physical proximity with a rollover cable; OOB uses public internet Telnet"
+    ],
+    "correct_index": 2,
+    "explanation": "Out-of-band access stays reachable even when production routing, VLANs, or interfaces fail."
+  },
+  {
+    "id": 230,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.4 Device Access & Data",
+    "question": "Which protocol centralizes log messages (interface state changes, login failures, CPU alerts) from multiple Cisco devices onto a dedicated log server?",
+    "options": [
+      "CDP",
+      "DHCP",
+      "Syslog (UDP 514 by default)",
+      "TFTP"
+    ],
+    "correct_index": 2,
+    "explanation": "Syslog streams timestamped event messages with severity levels 0–7 to a centralized collector for auditing and diagnostics."
+  },
+  {
+    "id": 231,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.4 Device Access & Data",
+    "question": "Why is configuring NTP essential on switches and routers that forward Syslog events?",
+    "options": [
+      "Because Cisco switches cannot boot without an external NTP server",
+      "Because Syslog drops all packets unless NTP runs over TCP 443",
+      "So log timestamps across all network devices align accurately when correlating the timeline of an outage or security incident",
+      "Because NTP automatically fixes bad Ethernet cables"
+    ],
+    "correct_index": 2,
+    "explanation": "Without synchronized clocks via NTP, correlating events across routers, firewalls, and servers becomes unreliable."
+  },
+  {
+    "id": 232,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.4 Device Access & Data",
+    "question": "In Syslog severity levels 0 through 7, which numeric level represents the highest severity (Emergency) vs. Informational?",
+    "options": [
+      "Level 7 = Emergency; Level 0 = Debugging",
+      "Level 0 = Debug; Level 5 = Fatal",
+      "Level 0 = Emergency (most severe); Level 6 = Informational (Level 7 = Debugging)",
+      "Level 1 = Informational; Level 10 = Critical"
+    ],
+    "correct_index": 2,
+    "explanation": "Syslog levels run 0 (Emergency) down to 7 (Debugging): Remember 'Every Awesome Cisco Engineer Will Need Icecream Daily' (0–7)."
+  },
+  {
+    "id": 233,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.4 Device Access & Data",
+    "question": "How does SNMPv3 improve upon SNMPv1 and SNMPv2c for collecting device health metrics?",
+    "options": [
+      "SNMPv3 adds message integrity, authentication, and encryption instead of relying on plaintext community strings",
+      "SNMPv3 uses fiber-only console cables",
+      "SNMPv3 replaces UDP with ICMP ping packets",
+      "SNMPv3 eliminates the need for IP addresses on switches"
+    ],
+    "correct_index": 0,
+    "explanation": "SNMPv1/v2c send community strings in cleartext; SNMPv3 supports authPriv (username, authentication, and encryption)."
+  },
+  {
+    "id": 234,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.4 Device Access & Data",
+    "question": "Which Cisco proprietary Layer 2 discovery protocol collects model, IP address, IOS version, and port IDs of directly connected Cisco neighbors?",
+    "options": [
+      "NAT",
+      "CDP (Cisco Discovery Protocol)",
+      "OSPF",
+      "STP"
+    ],
+    "correct_index": 1,
+    "explanation": "CDP runs at Layer 2 on Cisco devices (while LLDP is the IEEE 802.1AB vendor-neutral equivalent)."
+  },
+  {
+    "id": 235,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.4 Device Access & Data",
+    "question": "Which vendor-neutral IEEE standard discovery protocol provides neighbor information between mixed-vendor switches, routers, and VoIP phones?",
+    "options": [
+      "EIGRP",
+      "LLDP (Link Layer Discovery Protocol, IEEE 802.1AB)",
+      "VTP",
+      "CDP"
+    ],
+    "correct_index": 1,
+    "explanation": "LLDP works across Cisco, Aruba, Juniper, HP, and VoIP phones, unlike Cisco-proprietary CDP."
+  },
+  {
+    "id": 236,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "In Cisco IOS CLI, what does the `>` prompt (`Switch>`) signify compared to `#` (`Switch#`)?",
+    "options": [
+      "`>` means the router is powered off; `#` means boot failed",
+      "`>` is User EXEC mode (limited read-only checks); `#` is Privileged EXEC mode (full `show`, `debug`, `copy`, and access to config mode)",
+      "`>` restricts access to IPv6 only; `#` enables IPv4",
+      "`>` is Global Configuration mode; `#` is Interface mode"
+    ],
+    "correct_index": 1,
+    "explanation": "Typing `enable` transitions from User EXEC (`>`) to Privileged EXEC (`#`), unlocking full diagnostics and `configure terminal`."
+  },
+  {
+    "id": 237,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Which Cisco IOS command provides a single-screen table of all interfaces, their IPv4 addresses, Layer 1 Status, and Layer 2 Protocol state?",
+    "options": [
+      "`show running-config`",
+      "`show ip interface brief`",
+      "`show inventory`",
+      "`show ip route`"
+    ],
+    "correct_index": 1,
+    "explanation": "`show ip interface brief` is the go-to triage command for checking interface IP assignments and up/up vs. down states."
+  },
+  {
+    "id": 238,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "In `show ip interface brief`, an interface shows Status = `administratively down` and Protocol = `down`. What does this mean?",
+    "options": [
+      "The connected switch has a spanning-tree loop",
+      "The interface is up and forwarding packets normally",
+      "The interface currently has the `shutdown` command configured on it",
+      "The cable is broken at Layer 1 even though `no shutdown` was typed"
+    ],
+    "correct_index": 2,
+    "explanation": "`administratively down` specifically indicates an administrator disabled the interface (`shutdown`); bringing it up requires `no shutdown`."
+  },
+  {
+    "id": 239,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "In `show ip interface brief`, what does Status = `down` and Protocol = `down` (NOT administratively down) usually point to?",
+    "options": [
+      "A Layer 1 problem—unplugged/bad cable, dead transceiver, powered-off neighbor, or speed/clock mismatch",
+      "An expired DHCP lease on a remote PC",
+      "A missing `no shutdown` command on that interface",
+      "A firewall ACL blocking TCP port 443"
+    ],
+    "correct_index": 0,
+    "explanation": "When an interface is enabled (`no shutdown`) yet Status is `down`, there is no Layer 1 physical signal detected."
+  },
+  {
+    "id": 240,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "In `show ip interface brief`, an interface shows Status = `up` and Protocol = `down`. What does this indicate?",
+    "options": [
+      "The interface is fully operational and passing IP traffic",
+      "The device has no power cord attached",
+      "Layer 1 physical link is present, but Layer 2 data-link protocol/keepalives or encapsulation failed",
+      "The interface is disabled via `shutdown`"
+    ],
+    "correct_index": 2,
+    "explanation": "Status = `up` / Protocol = `down` means Layer 1 carrier exists, but Layer 2 negotiation/keepalives (e.g., encapsulation mismatch) failed."
+  },
+  {
+    "id": 241,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Which Cisco IOS command displays the active routing table, including Connected (`C`), Local (`L`), Static (`S`), and OSPF (`O`) routes?",
+    "options": [
+      "`show interfaces`",
+      "`show ip arp`",
+      "`show ip route`",
+      "`show mac address-table`"
+    ],
+    "correct_index": 2,
+    "explanation": "`show ip route` shows every known IPv4 network prefix, administrative distance/metric, next-hop IP, and exit interface."
+  },
+  {
+    "id": 242,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "In `show ip route` output, what does the code `S*` next to `0.0.0.0/0` indicate?",
+    "options": [
+      "A directly connected switch port",
+      "A statically configured default route (Gateway of Last Resort)",
+      "A spanning-tree blocked path",
+      "An OSPF external summary route"
+    ],
+    "correct_index": 1,
+    "explanation": "`S` means static and `*` marks a candidate default route."
+  },
+  {
+    "id": 243,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Which command lists directly connected Cisco neighbors, showing local interface, holdtime, capability, platform, and remote port ID?",
+    "options": [
+      "`show ip route`",
+      "`show cdp neighbors`",
+      "`show vlan brief`",
+      "`show version`"
+    ],
+    "correct_index": 1,
+    "explanation": "`show cdp neighbors` (and `show cdp neighbors detail` for neighbor IP/IOS version) maps physical Cisco neighbor connections."
+  },
+  {
+    "id": 244,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Which command on a Cisco Catalyst switch shows which MAC addresses are learned on each VLAN and switch port?",
+    "options": [
+      "`show inventory`",
+      "`show ip interface brief`",
+      "`show cdp neighbors`",
+      "`show mac address-table`"
+    ],
+    "correct_index": 3,
+    "explanation": "`show mac address-table` helps locate which physical port an endpoint (by MAC address) is plugged into."
+  },
+  {
+    "id": 245,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Which Cisco IOS command displays the active configuration currently executing in RAM?",
+    "options": [
+      "`show running-config`",
+      "`show startup-config`",
+      "`show flash:`",
+      "`show version`"
+    ],
+    "correct_index": 0,
+    "explanation": "`running-config` resides in volatile RAM; changes made there are lost on reboot unless saved to `startup-config` (NVRAM)."
+  },
+  {
+    "id": 246,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "How do you save the active `running-config` in RAM to persistent NVRAM so changes survive a reboot?",
+    "options": [
+      "`copy startup-config running-config`",
+      "`reload`",
+      "`copy running-config startup-config` (or `write memory`)",
+      "`show running-config`"
+    ],
+    "correct_index": 2,
+    "explanation": "`copy running-config startup-config` writes the active config to NVRAM; reversing the order overwrites RAM with old config!"
+  },
+  {
+    "id": 247,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Which Cisco IOS command shows the IOS software version, hardware model, system uptime, memory size, and configuration register?",
+    "options": [
+      "`show interfaces status`",
+      "`show ip arp`",
+      "`show processes cpu`",
+      "`show version`"
+    ],
+    "correct_index": 3,
+    "explanation": "`show version` reports OS release, uptime, reload reason, RAM/flash capacity, and config register."
+  },
+  {
+    "id": 248,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Which command provides detailed per-interface statistics including bandwidth, duplex, encapsulation, input errors, CRC errors, runts, and giants?",
+    "options": [
+      "`show clock`",
+      "`show cdp neighbors`",
+      "`show ip route`",
+      "`show interfaces` (or `show interface Gi0/1`)"
+    ],
+    "correct_index": 3,
+    "explanation": "`show interfaces` exposes physical/Layer 2 error counters such as CRC errors, input/output drops, and duplex/speed negotiation."
+  },
+  {
+    "id": 249,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "When inspecting `show interfaces Gi0/1`, a high and rising count of 'CRC' errors usually points to what issue?",
+    "options": [
+      "Expired user Active Directory password",
+      "Physical media problem: damaged/unshielded cable, EMI interference, dirty fiber optic end-face, or duplex mismatch",
+      "Correctly functioning full-duplex fiber link",
+      "Missing DNS AAAA record"
+    ],
+    "correct_index": 1,
+    "explanation": "Cyclic Redundancy Check (CRC) errors occur when received frames fail FCS integrity checks due to noise, bad cabling, or dirty optics."
+  },
+  {
+    "id": 250,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Which Cisco IOS command lists physical hardware modules, chassis/SFP product IDs (PIDs), and serial numbers?",
+    "options": [
+      "`show spanning-tree`",
+      "`show inventory`",
+      "`show vlan brief`",
+      "`show ip nat translations`"
+    ],
+    "correct_index": 1,
+    "explanation": "`show inventory` reads EEPROM data for chassis, power supplies, line cards, and installed SFP transceivers."
+  },
+  {
+    "id": 251,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Which switch command lists configured VLAN IDs, names, status, and which access ports belong to each VLAN?",
+    "options": [
+      "`show arp`",
+      "`show interfaces trunk`",
+      "`show vlan brief`",
+      "`show ip route`"
+    ],
+    "correct_index": 2,
+    "explanation": "`show vlan brief` quickly verifies port-to-VLAN assignments (note: trunk ports do not list under individual access VLANs here)."
+  },
+  {
+    "id": 252,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Which command on a Cisco switch verifies which ports are currently operating as 802.1Q trunks, their native VLAN, and allowed VLAN list?",
+    "options": [
+      "`show ip interface brief`",
+      "`show interfaces trunk`",
+      "`show cdp neighbors`",
+      "`show vlan brief`"
+    ],
+    "correct_index": 1,
+    "explanation": "`show interfaces trunk` inspects trunking status, 802.1Q encapsulation, native VLAN, and allowed/forwarding VLANs."
+  },
+  {
+    "id": 253,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Which command displays the Cisco router's IP-to-MAC address resolution cache?",
+    "options": [
+      "`show version`",
+      "`show ip arp` (or `show arp`)",
+      "`show mac address-table`",
+      "`show ip route`"
+    ],
+    "correct_index": 1,
+    "explanation": "`show ip arp` reveals IP addresses learned on Layer 3 interfaces and their corresponding Layer 2 MAC addresses."
+  },
+  {
+    "id": 254,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Why might a switch `show running-config` appear blank or refuse changes when typed at `Switch>`?",
+    "options": [
+      "`show running-config` requires Privileged EXEC mode (`Switch#`) via the `enable` command",
+      "Because running-config is encrypted with AES-256 by default",
+      "Because Cisco switches only store configs in DNS",
+      "Because `>` mode only manages Wi-Fi access points"
+    ],
+    "correct_index": 0,
+    "explanation": "User EXEC (`>`) restricts viewing `running-config` for security; entering `enable` moves to `#` mode."
+  },
+  {
+    "id": 255,
+    "domain": "5.0 Diagnosing Problems",
+    "objective": "5.5 Cisco show Commands",
+    "question": "Which `show` command displays switch stack member numbers, roles (Active/Standby), priorities, and Ready status?",
+    "options": [
+      "`show vlan brief`",
+      "`show cdp neighbors`",
+      "`show switch`",
+      "`show inventory`"
+    ],
+    "correct_index": 2,
+    "explanation": "On stackable Catalyst switches, `show switch` summarizes stack member IDs, active master election, MAC addresses, and stack state."
+  },
+  {
+    "id": 256,
+    "domain": "6.0 Security",
+    "objective": "6.1 Firewalls & Filtering",
+    "question": "How does a stateful firewall differ from a basic stateless packet-filtering firewall?",
+    "options": [
+      "A stateful firewall tracks active connection sessions in a state table and automatically permits valid return traffic",
+      "A stateful firewall operates exclusively at Layer 1 physical cabling",
+      "A stateful firewall cannot inspect TCP or UDP port numbers",
+      "A stateless firewall inspects encrypted HTTPS application payloads deeply"
+    ],
+    "correct_index": 0,
+    "explanation": "Stateful inspection remembers outbound connections (e.g., client -> port 443) so legitimate return packets are dynamically permitted without exposing inbound ports permanently."
+  },
+  {
+    "id": 257,
+    "domain": "6.0 Security",
+    "objective": "6.1 Firewalls & Filtering",
+    "question": "At the end of every Cisco Access Control List (ACL), what hidden rule applies automatically if no earlier entry matches?",
+    "options": [
+      "Implicit `deny any` (all unmatched packets are dropped)",
+      "Implicit redirect to DMZ",
+      "Implicit `permit any` (all unmatched packets are allowed)",
+      "Implicit logging without dropping"
+    ],
+    "correct_index": 0,
+    "explanation": "ACLs always conclude with an implicit deny all; therefore, an ACL with only deny entries blocks 100% of traffic unless an explicit permit rule is added."
+  },
+  {
+    "id": 258,
+    "domain": "6.0 Security",
+    "objective": "6.1 Firewalls & Filtering",
+    "question": "In what order does a firewall or Cisco ACL evaluate rules against an incoming packet?",
+    "options": [
+      "Top-down sequentially, stopping immediately at the FIRST matching rule",
+      "Bottom-up from the last line first",
+      "Random order weighted by port number",
+      "Evaluates every rule in the entire list and averages the action"
+    ],
+    "correct_index": 0,
+    "explanation": "Rule ordering is critical: placing a broad `permit ip any any` or `deny` above specific exceptions overrides everything below it."
+  },
+  {
+    "id": 259,
+    "domain": "6.0 Security",
+    "objective": "6.1 Firewalls & Filtering",
+    "question": "What is the purpose of a DMZ (demilitarized zone / screened subnet) in a corporate firewall architecture?",
+    "options": [
+      "Replaces DNS resolution with static hosts files",
+      "Disables encryption on internal database backups",
+      "Isolates publicly accessible servers (web, mail, VPN gateway) from the trusted internal LAN",
+      "Connects employee personal laptops directly to the domain controller"
+    ],
+    "correct_index": 2,
+    "explanation": "If an external-facing server in the DMZ is compromised, strict firewall policies between DMZ and the internal LAN block lateral movement."
+  },
+  {
+    "id": 260,
+    "domain": "6.0 Security",
+    "objective": "6.1 Firewalls & Filtering",
+    "question": "What distinguishes a Next-Generation Firewall (NGFW) from a traditional port-based stateful firewall?",
+    "options": [
+      "NGFW blocks all traffic on TCP port 443 permanently",
+      "NGFW operates only on coaxial DOCSIS modems",
+      "NGFW adds Deep Packet Inspection (DPI), application awareness, Intrusion Prevention (IPS), and user identity filtering",
+      "NGFW removes stateful connection tracking completely"
+    ],
+    "correct_index": 2,
+    "explanation": "NGFWs identify specific applications (e.g., blocking BitTorrent or specific social apps even over port 443) and inspect traffic for exploit signatures."
+  },
+  {
+    "id": 261,
+    "domain": "6.0 Security",
+    "objective": "6.1 Firewalls & Filtering",
+    "question": "How does a host-based firewall (such as Windows Defender Firewall or Linux `ufw`/`nftables`) complement a perimeter network firewall?",
+    "options": [
+      "It assigns public IPv4 addresses to switches",
+      "It protects individual endpoints from lateral attacks originating from compromised devices already inside the LAN",
+      "It eliminates the need for any perimeter security or patching",
+      "It filters radio interference on 2.4 GHz Wi-Fi"
+    ],
+    "correct_index": 1,
+    "explanation": "Perimeter firewalls only inspect north-south traffic crossing the edge; host firewalls apply defense-in-depth to east-west local traffic."
+  },
+  {
+    "id": 262,
+    "domain": "6.0 Security",
+    "objective": "6.1 Firewalls & Filtering",
+    "question": "In a standard Cisco numbered IPv4 ACL (1–99), what single field can it match on?",
+    "options": [
+      "Source IPv4 address only",
+      "802.1Q VLAN tag IDs",
+      "Destination IP, source IP, and TCP/UDP port numbers",
+      "Application layer URL paths"
+    ],
+    "correct_index": 0,
+    "explanation": "Standard IPv4 ACLs filter solely on source IP; Extended ACLs (100–199) filter on protocol, source/destination IP, and ports."
+  },
+  {
+    "id": 263,
+    "domain": "6.0 Security",
+    "objective": "6.1 Firewalls & Filtering",
+    "question": "Where is best practice for placing an Extended ACL versus a Standard ACL on a router?",
+    "options": [
+      "Both exclusively on loopback interfaces",
+      "Always on the ISP modem rather than enterprise routers",
+      "Extended ACL closest to the source; Standard ACL closest to the destination",
+      "Standard ACL closest to the source; Extended ACL closest to the destination"
+    ],
+    "correct_index": 2,
+    "explanation": "Placing Extended ACLs near the source drops unwanted traffic immediately without wasting bandwidth, whereas Standard ACLs (source-only) avoid over-blocking when placed near the destination."
+  },
+  {
+    "id": 264,
+    "domain": "6.0 Security",
+    "objective": "6.1 Firewalls & Filtering",
+    "question": "When configuring a firewall policy allowing internal users to browse HTTPS websites securely, which outbound TCP port should be permitted?",
+    "options": [
+      "UDP 69",
+      "TCP 23",
+      "TCP 21",
+      "TCP 443"
+    ],
+    "correct_index": 3,
+    "explanation": "HTTPS runs over TLS on TCP port 443."
+  },
+  {
+    "id": 265,
+    "domain": "6.0 Security",
+    "objective": "6.1 Firewalls & Filtering",
+    "question": "Why is NAT alone NOT considered an adequate firewall replacement?",
+    "options": [
+      "NAT only translates IPv6 link-local addresses",
+      "NAT encrypts all traffic with weak WEP keys",
+      "NAT hides internal addressing topology by default, but does not inspect payloads, enforce granular outbound/east-west rules, or stop malicious allowed sessions",
+      "NAT makes every internal workstation directly reachable on port 22"
+    ],
+    "correct_index": 2,
+    "explanation": "NAT provides incidental inbound obscurity for unmapped ports, whereas real firewalls enforce stateful, application, and threat inspection policies."
+  },
+  {
+    "id": 266,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "What are the three pillars of the CIA Triad in information security?",
+    "options": [
+      "Compliance, Identity, and Authentication",
+      "Control, Inspection, and Auditing",
+      "Cryptography, Intrusion, and Antivirus",
+      "Confidentiality, Integrity, and Availability"
+    ],
+    "correct_index": 3,
+    "explanation": "Confidentiality prevents unauthorized disclosure, Integrity prevents unauthorized alteration, and Availability ensures reliable access when needed."
+  },
+  {
+    "id": 267,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "Which CIA triad pillar is directly violated by a Distributed Denial of Service (DDoS) attack flooding a web server until legitimate customers cannot connect?",
+    "options": [
+      "Availability",
+      "Non-repudiation",
+      "Integrity",
+      "Confidentiality"
+    ],
+    "correct_index": 0,
+    "explanation": "DoS/DDoS attacks exhaust bandwidth, CPU, or connection tables to deny legitimate users access (violating Availability)."
+  },
+  {
+    "id": 268,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "Using a cryptographic hash (such as SHA-256) to verify that a downloaded Cisco IOS image has not been corrupted or tampered with validates which CIA pillar?",
+    "options": [
+      "Authorization",
+      "Confidentiality",
+      "Availability",
+      "Integrity"
+    ],
+    "correct_index": 3,
+    "explanation": "Checksums and hashes detect any bit-level alteration or tampering, ensuring data Integrity."
+  },
+  {
+    "id": 269,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "Encrypting sensitive customer files at rest and in transit primarily enforces which CIA triad principle?",
+    "options": [
+      "Confidentiality",
+      "Availability",
+      "Load balancing",
+      "Redundancy"
+    ],
+    "correct_index": 0,
+    "explanation": "Encryption scrambles data so only authorized holders of the decryption key can read it (Confidentiality)."
+  },
+  {
+    "id": 270,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "What does the 'Principle of Least Privilege' require when assigning user and administrator permissions?",
+    "options": [
+      "Allowing all guests access to internal file servers by default",
+      "Granting each user, service, or device only the minimum permissions strictly required to perform its authorized job",
+      "Removing all passwords from internal printers",
+      "Giving every employee temporary Domain Admin access for convenience"
+    ],
+    "correct_index": 1,
+    "explanation": "Least privilege limits blast radius if an account is compromised or a user makes an accidental mistake."
+  },
+  {
+    "id": 271,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "What does 'Defense in Depth' mean in network security design?",
+    "options": [
+      "Disabling Wi-Fi completely across an entire enterprise",
+      "Relying solely on a single strong firewall password with no endpoint protection",
+      "Hiding Ethernet cables inside concrete walls without passwords",
+      "Layering multiple independent security controls (perimeter firewall, VLANs, MFA, endpoint AV, backups) so a single failure does not expose the asset"
+    ],
+    "correct_index": 3,
+    "explanation": "If an attacker bypasses one layer (e.g., phishing slips past email filtering), MFA, host firewall, and least privilege still contain the breach."
+  },
+  {
+    "id": 272,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "In the AAA security framework, what does each 'A' stand for?",
+    "options": [
+      "Access, Auditing, Antivirus",
+      "Authentication (who are you), Authorization (what can you do), Accounting (what did you do)",
+      "Availability, Encryption, Alerting",
+      "Addressing, ARP, Aggregation"
+    ],
+    "correct_index": 1,
+    "explanation": "AAA verifies identity (Authentication), enforces permissions (Authorization), and logs actions/session data (Accounting)."
+  },
+  {
+    "id": 273,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "What are the three classic authentication factor categories used in Multi-Factor Authentication (MFA)?",
+    "options": [
+      "Two different passwords written on separate sticky notes",
+      "Something you know (password/PIN), something you have (token/authenticator app/smartcard), something you are (biometric)",
+      "Username, email address, and home street address",
+      "IP address, MAC address, and subnet mask"
+    ],
+    "correct_index": 1,
+    "explanation": "True MFA requires factors from at least TWO different categories (two passwords alone are still single-factor)."
+  },
+  {
+    "id": 274,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "How does TACACS+ differ from RADIUS as an AAA protocol?",
+    "options": [
+      "TACACS+ cannot log CLI commands",
+      "RADIUS is Cisco-proprietary while TACACS+ works only for Wi-Fi guests",
+      "TACACS+ is unencrypted plaintext, while RADIUS uses SSH port 22",
+      "TACACS+ uses TCP (port 49), encrypts the entire payload, and separates Authentication, Authorization, and Accounting (popular for Cisco CLI admin); RADIUS uses UDP (1812/1813) and encrypts only passwords"
+    ],
+    "correct_index": 3,
+    "explanation": "Cisco network admins frequently use TACACS+ for granular per-command CLI authorization, while RADIUS excels at network access / 802.1X."
+  },
+  {
+    "id": 275,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "What is the primary difference between symmetric encryption (AES) and asymmetric encryption (RSA/ECC)?",
+    "options": [
+      "Symmetric is slow and used only for digital signatures; asymmetric encrypts gigabytes per second",
+      "Symmetric uses one shared secret key for both encryption and decryption; asymmetric uses a mathematically paired public key and private key",
+      "Asymmetric requires no keys at all",
+      "Symmetric encryption cannot secure VPN tunnels"
+    ],
+    "correct_index": 1,
+    "explanation": "TLS and VPNs combine both: asymmetric crypto verifies identity and exchanges keys, while fast symmetric AES encrypts bulk session data."
+  },
+  {
+    "id": 276,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "What is a 'phishing' attack?",
+    "options": [
+      "Flooding a switch CAM table with thousands of fake MAC addresses",
+      "Overheating a fiber transceiver using excessive laser power",
+      "Scanning open TCP ports from 1 to 65535 using Nmap",
+      "A social engineering attack using deceptive emails, texts, or fake websites to trick victims into revealing credentials or installing malware"
+    ],
+    "correct_index": 3,
+    "explanation": "Phishing targets human trust rather than technical software flaws to steal logins or gain an initial foothold."
+  },
+  {
+    "id": 277,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "How does 'spear phishing' differ from generic mass phishing?",
+    "options": [
+      "Spear phishing uses only physical mail rather than email",
+      "Spear phishing targets a specific individual or organization using personalized context to appear highly believable",
+      "Spear phishing targets exclusively Wi-Fi routers",
+      "Spear phishing cannot deliver malicious links"
+    ],
+    "correct_index": 1,
+    "explanation": "Spear phishing tailors details (names, vendors, projects) to specific targets; targeting high-level executives is often called whaling."
+  },
+  {
+    "id": 278,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "What best protects an organization from permanent data loss during a ransomware attack?",
+    "options": [
+      "Paying the ransom immediately without investigating",
+      "Storing backups on an openly writable mapped network drive",
+      "Maintaining tested, offline or immutable backups alongside endpoint protection and least privilege",
+      "Turning off Windows Defender Firewall"
+    ],
+    "correct_index": 2,
+    "explanation": "Offline/immutable backups ensure critical data can be restored cleanly without paying attackers."
+  },
+  {
+    "id": 279,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "What type of attack occurs when a rogue device on a LAN sends forged ARP replies claiming its own MAC owns the default gateway's IP?",
+    "options": [
+      "ARP spoofing / ARP poisoning (enabling Man-in-the-Middle interception)",
+      "SQL injection",
+      "DNS amplification",
+      "Password spraying"
+    ],
+    "correct_index": 0,
+    "explanation": "By poisoning victims' ARP caches, the attacker intercepts Layer 2 frames destined for the default gateway."
+  },
+  {
+    "id": 280,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "What physical security control keeps unauthorized visitors from plugging a laptop or rogue AP directly into an IDF closet switch?",
+    "options": [
+      "Increasing Wi-Fi transmit power to 100%",
+      "Disabling spanning-tree loop protection",
+      "Enabling Telnet on all switch interfaces",
+      "Locked telecom closets/racks, badge access, cameras, and disabling unused switch ports"
+    ],
+    "correct_index": 3,
+    "explanation": "Physical access often bypasses network perimeter defenses; locking wiring closets and shutting down unused ports stops unauthorized physical taps."
+  },
+  {
+    "id": 281,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "What security concept ensures that no single administrator can both initiate and approve a critical financial or firewall rule change alone?",
+    "options": [
+      "Separation of duties",
+      "VLAN pruning",
+      "Port aggregation",
+      "Split-DNS"
+    ],
+    "correct_index": 0,
+    "explanation": "Separation of duties requires two or more individuals for sensitive tasks, preventing insider fraud or catastrophic single-person mistakes."
+  },
+  {
+    "id": 282,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "Which Cisco switch feature helps prevent an unauthorized user from plugging a rogue DHCP server into an access port?",
+    "options": [
+      "PortFast",
+      "VTP",
+      "CDP",
+      "DHCP Snooping"
+    ],
+    "correct_index": 3,
+    "explanation": "DHCP Snooping designates uplink ports as trusted and blocks DHCP Offer/Ack messages coming from untrusted client ports."
+  },
+  {
+    "id": 283,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "What is 'Zero Trust' architecture in modern networking?",
+    "options": [
+      "Disconnecting the company completely from the internet",
+      "Removing TLS certificates from internal web portals",
+      "Allowing all traffic inside RFC 1918 subnets without authentication",
+      "Never trust implicitly based on network location; continuously verify every user, device, and request regardless of whether it is inside or outside the perimeter"
+    ],
+    "correct_index": 3,
+    "explanation": "Zero Trust assumes breach and authenticates/authorizes every session strictly per identity, device health, and context."
+  },
+  {
+    "id": 284,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "Which vulnerability occurs when outdated software or router firmware contains known security flaws with patches already available from the vendor?",
+    "options": [
+      "Hardware duplex mismatch",
+      "APIPA address collision",
+      "Unpatched/outdated software vulnerability",
+      "Single-mode modal dispersion"
+    ],
+    "correct_index": 2,
+    "explanation": "Regularly patching OSes, applications, and network firmware closes publicly disclosed CVEs before attackers exploit them."
+  },
+  {
+    "id": 285,
+    "domain": "6.0 Security",
+    "objective": "6.2 Foundational Security",
+    "question": "What happens in a 'man-in-the-middle' (MitM / On-Path) attack on an unencrypted Wi-Fi hotspot?",
+    "options": [
+      "The ISP deletes the site's DNS A record",
+      "An attacker silently intercepts and potentially modifies communications between the user and the destination server",
+      "The hotspot increases signal strength to double speed",
+      "The user's NIC upgrades automatically to Cat6a"
+    ],
+    "correct_index": 1,
+    "explanation": "On unencrypted links or fake Evil Twin hotspots, an on-path attacker can read plaintext traffic or inject payloads—mitigated by HTTPS/TLS and VPNs."
+  },
+  {
+    "id": 286,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "Which wireless security protocol is the modern recommended standard for home and small-office Wi-Fi routers, replacing WPA2's older 4-way PSK exchange with SAE?",
+    "options": [
+      "WPA3-Personal (Simultaneous Authentication of Equals / SAE)",
+      "WPA-TKIP",
+      "WEP",
+      "Open with MAC filtering only"
+    ],
+    "correct_index": 0,
+    "explanation": "WPA3-Personal uses SAE ('Dragonfly' handshake) to defeat offline dictionary cracking attacks that affected WPA2-PSK."
+  },
+  {
+    "id": 287,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "Which encryption cipher is required for secure WPA2 deployments (whereas TKIP and WEP are obsolete and insecure)?",
+    "options": [
+      "TKIP",
+      "RC4 (WEP)",
+      "DES",
+      "AES (CCMP)"
+    ],
+    "correct_index": 3,
+    "explanation": "WPA2-AES (CCMP) provides strong encryption; WEP (RC4) and WPA/TKIP are trivially crackable and deprecated."
+  },
+  {
+    "id": 288,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "Why should Wi-Fi Protected Setup (WPS) PIN mode be disabled on a home or small-office wireless router?",
+    "options": [
+      "WPS disables IPv6 SLAAC on Ethernet ports",
+      "WPS permanently cuts Wi-Fi throughput to 1 Mbps",
+      "The 8-digit WPS PIN design has a cryptographic brute-force flaw allowing attackers to recover the Wi-Fi passphrase in hours",
+      "WPS forces the router into 2.4 GHz channel 14"
+    ],
+    "correct_index": 2,
+    "explanation": "Splitting the 8-digit WPS PIN validation into two short halves reduces the search space to ~11,000 guesses, exposing the WPA2 key."
+  },
+  {
+    "id": 289,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "Why is disabling SSID broadcasting ('hidden SSID') NOT effective security on its own?",
+    "options": [
+      "Hidden SSIDs disable AES encryption automatically",
+      "Hidden SSIDs violate IEEE 802.3 Ethernet standards",
+      "Hidden SSIDs cause IPv4 addresses to convert to public IPs",
+      "Client devices actively broadcast probe requests containing the SSID in plaintext, and wireless sniffers discover the name easily"
+    ],
+    "correct_index": 3,
+    "explanation": "Hiding the SSID is mere security through obscurity; real protection comes from WPA2-AES or WPA3."
+  },
+  {
+    "id": 290,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "Why is MAC address filtering weak as a standalone wireless security control?",
+    "options": [
+      "MAC filtering blocks all DHCP requests from wired PCs",
+      "MAC addresses change randomly every millisecond on wired desktops",
+      "Switches cannot forward frames with MAC addresses",
+      "Authorized client MAC addresses are sent unencrypted in 802.11 headers and can easily be sniffed and spoofed by an attacker"
+    ],
+    "correct_index": 3,
+    "explanation": "MAC addresses are cleartext Layer 2 identifiers easily spoofed in software once sniffed over the air."
+  },
+  {
+    "id": 291,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "What is the FIRST administrative step you should take immediately after unboxing and connecting to a new SOHO wireless router?",
+    "options": [
+      "Publish the router's admin portal on TCP port 80 externally",
+      "Change the default administrator username/password and check for firmware updates",
+      "Enable remote Telnet access from the public WAN internet",
+      "Set wireless security to WEP for maximum compatibility"
+    ],
+    "correct_index": 1,
+    "explanation": "Default router credentials (like admin/admin) are publicly documented; changing them and patching firmware immediately reduces compromise risk."
+  },
+  {
+    "id": 292,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "Why is enabling a separate 'Guest Wi-Fi' network with client/LAN isolation recommended for visitors or smart-home IoT devices?",
+    "options": [
+      "It grants internet access while blocking guests from reaching internal LAN devices, NAS shares, and the router admin page",
+      "It bypasses WPA2/WPA3 encryption cleanly",
+      "It doubles the router's ISP download bandwidth",
+      "It lets guests configure static routes on your router"
+    ],
+    "correct_index": 0,
+    "explanation": "Guest isolation restricts guests to the WAN gateway only, protecting internal PCs and printers."
+  },
+  {
+    "id": 293,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "How does WPA2/WPA3-Enterprise differ from WPA2/WPA3-Personal?",
+    "options": [
+      "Enterprise operates only on 900 MHz radio frequencies",
+      "Enterprise eliminates passwords completely and runs open",
+      "Enterprise uses IEEE 802.1X with a RADIUS server for unique per-user credentials/certificates rather than one shared passphrase",
+      "Enterprise stores one shared passphrase inside every Ethernet switch"
+    ],
+    "correct_index": 2,
+    "explanation": "When an employee leaves in an Enterprise deployment, disabling their single RADIUS/AD account revokes Wi-Fi without rekeying every device."
+  },
+  {
+    "id": 294,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "Why should 'Remote Management' (exposing the router's web admin GUI to the WAN interface) usually be left DISABLED on a SOHO router?",
+    "options": [
+      "Because it forces all local Ethernet ports to 10 Mbps",
+      "Exposing the admin interface to the public internet invites automated brute-force logins and zero-day router exploits",
+      "Because enabling remote management turns off NAT",
+      "Because WAN management blocks outbound HTTPS browsing"
+    ],
+    "correct_index": 1,
+    "explanation": "Router administration should stay confined to the local trusted LAN (or via an encrypted VPN tunnel)."
+  },
+  {
+    "id": 295,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "What security risk is introduced by leaving UPnP (Universal Plug and Play) enabled on a home or small-office router?",
+    "options": [
+      "UPnP disables DHCP leases for smartphones",
+      "UPnP forces DNS lookups to fail",
+      "UPnP converts Cat6 cables into half-duplex hubs",
+      "Malware or untrusted LAN devices can silently open inbound port forwards through the router firewall without admin approval"
+    ],
+    "correct_index": 3,
+    "explanation": "UPnP automates port forwarding for gaming/apps, which malicious scripts inside the LAN can abuse to expose internal ports externally."
+  },
+  {
+    "id": 296,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "What is an 'Evil Twin' wireless attack?",
+    "options": [
+      "An attacker sets up a rogue access point broadcasting the same SSID as a legitimate network to trick users into connecting and intercepting their traffic",
+      "Configuring both 2.4 GHz and 5 GHz radios with the same SSID legally on one AP",
+      "Assigning two routers the same default subnet mask",
+      "Plugging two Cat6 patch cords between two switches without STP"
+    ],
+    "correct_index": 0,
+    "explanation": "Clients often auto-connect to an Evil Twin with stronger local signal, especially on open guest Wi-Fi; 802.1X server certs and VPNs counter this risk."
+  },
+  {
+    "id": 297,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "What makes a strong WPA2-Personal passphrase resistant to offline dictionary attacks?",
+    "options": [
+      "Enabling WPS alongside a 6-digit PIN",
+      "Long, random length (e.g., 16+ characters or multi-word random passphrase) not based on common words, names, or the SSID",
+      "Using the building street address alone",
+      "An 8-character password matching the router brand name"
+    ],
+    "correct_index": 1,
+    "explanation": "WPA2 4-way handshakes can be captured passively and cracked offline, so length and randomness directly defeat dictionary/wordlist attacks."
+  },
+  {
+    "id": 298,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "If an older legacy barcode scanner only supports WPA2 while modern laptops support WPA3, which transitional mode can a router/AP offer (with awareness of downgrade trade-offs)?",
+    "options": [
+      "WEP Open System",
+      "Unencrypted Captive Portal",
+      "WPA2/WPA3-Personal Transition Mode (AES)",
+      "Telnet Clear-Mode"
+    ],
+    "correct_index": 2,
+    "explanation": "WPA2/WPA3 transition mode allows WPA3 clients to connect using SAE while remaining backwards-compatible with WPA2-AES clients."
+  },
+  {
+    "id": 299,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "Why is using a trusted VPN recommended when checking sensitive corporate accounts over public cafe or airport Wi-Fi?",
+    "options": [
+      "A VPN encrypts all traffic in a tunnel between your device and the VPN endpoint, protecting against local sniffing and Evil Twin hotspots",
+      "A VPN permanently turns off the airport's DHCP server",
+      "A VPN converts public Wi-Fi into physical fiber optic cabling",
+      "A VPN automatically updates the cafe router's firmware"
+    ],
+    "correct_index": 0,
+    "explanation": "Even on untrusted open hotspots, a VPN prevents local eavesdroppers on the same wireless segment from inspecting your traffic."
+  },
+  {
+    "id": 300,
+    "domain": "6.0 Security",
+    "objective": "6.3 Wireless & Router Security",
+    "question": "Which IEEE standard provides port-based network access control (PNAC) requiring supplicant authentication against an authentication server before opening a switch port or enterprise WLAN?",
+    "options": [
+      "IEEE 802.1D",
+      "IEEE 802.3bt",
+      "IEEE 802.1Q",
+      "IEEE 802.1X"
+    ],
+    "correct_index": 3,
+    "explanation": "802.1X authenticates wired or wireless endpoints via EAP/RADIUS before granting full network access."
+  }
+]

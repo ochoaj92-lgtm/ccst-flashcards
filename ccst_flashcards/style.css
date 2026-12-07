@@ -1,0 +1,154 @@
+/* Stylesheet for CCST Networking Flashcards (GTK4 + Libadwaita) */
+
+.filter-strip {
+    padding: 8px 16px 6px 16px;
+}
+
+.flashcard-surface {
+    background-color: @card_bg_color;
+    border: 1px solid alpha(@window_fg_color, 0.12);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 2px 10px alpha(black, 0.08);
+}
+
+.pill-badge {
+    border-radius: 999px;
+    padding: 4px 11px;
+    font-size: 0.85em;
+    font-weight: 600;
+}
+
+.domain-badge {
+    background-color: alpha(@accent_bg_color, 0.16);
+    color: @accent_color;
+}
+
+.objective-badge {
+    background-color: alpha(@window_fg_color, 0.08);
+    color: alpha(@window_fg_color, 0.85);
+}
+
+.status-new {
+    background-color: alpha(@window_fg_color, 0.08);
+    color: alpha(@window_fg_color, 0.72);
+}
+
+.status-mastered {
+    background-color: alpha(#26a269, 0.18);
+    color: #26a269;
+}
+
+.status-review {
+    background-color: alpha(#e5a50a, 0.22);
+    color: #c68600;
+}
+
+.question-title {
+    font-size: 1.24em;
+    font-weight: 600;
+    line-height: 1.45;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+
+.option-btn {
+    padding: 13px 16px;
+    border-radius: 12px;
+    border: 1px solid alpha(@window_fg_color, 0.14);
+    background-color: alpha(@window_fg_color, 0.03);
+    transition: all 140ms ease;
+}
+
+.option-btn:hover:not(:disabled) {
+    background-color: alpha(@accent_bg_color, 0.10);
+    border-color: alpha(@accent_bg_color, 0.45);
+}
+
+.option-keycap {
+    min-width: 30px;
+    min-height: 30px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.92em;
+    background-color: alpha(@window_fg_color, 0.09);
+    color: @window_fg_color;
+}
+
+.option-label {
+    font-size: 1.02em;
+    line-height: 1.35;
+}
+
+.option-correct {
+    background-color: alpha(#26a269, 0.16);
+    border: 2px solid #26a269;
+}
+
+.option-correct .option-keycap {
+    background-color: #26a269;
+    color: #ffffff;
+}
+
+.option-wrong {
+    background-color: alpha(#e01b24, 0.15);
+    border: 2px solid #e01b24;
+}
+
+.option-wrong .option-keycap {
+    background-color: #e01b24;
+    color: #ffffff;
+}
+
+.option-dimmed {
+    opacity: 0.62;
+}
+
+.explanation-box {
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-top: 8px;
+    background-color: alpha(@accent_bg_color, 0.09);
+    border-left: 4px solid @accent_bg_color;
+}
+
+.explanation-correct {
+    background-color: alpha(#26a269, 0.11);
+    border-left: 4px solid #26a269;
+}
+
+.explanation-wrong {
+    background-color: alpha(#e01b24, 0.10);
+    border-left: 4px solid #e01b24;
+}
+
+.explanation-heading {
+    font-weight: 700;
+    font-size: 1.02em;
+}
+
+.explanation-body {
+    font-size: 0.97em;
+    line-height: 1.42;
+}
+
+.flag-active {
+    color: #e5a50a;
+    background-color: alpha(#e5a50a, 0.16);
+}
+
+.nav-bar {
+    padding: 10px 16px 14px 16px;
+}
+
+.kbd-hint {
+    font-size: 0.82em;
+    opacity: 0.68;
+}
+
+.domain-stat-row {
+    background-color: @card_bg_color;
+    border: 1px solid alpha(@window_fg_color, 0.10);
+    border-radius: 12px;
+    padding: 12px 14px;
+}

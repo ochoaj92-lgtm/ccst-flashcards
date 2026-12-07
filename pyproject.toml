@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ccst-flashcards"
+version = "1.0.0"
+description = "Cross-platform Cisco CCST Networking (100-150) 300-card 4-option study app (Windows & Linux)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+ccst-flashcards = "ccst_flashcards.cli:main"
+
+[project.gui-scripts]
+ccst-flashcards-gui = "ccst_flashcards.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ccst_flashcards*"]
+
+[tool.setuptools.package-data]
+ccst_flashcards = ["data/*.json", "style.css"]
